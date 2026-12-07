@@ -1,17 +1,62 @@
 /* ==========================================================================
-   CSS Design System & Stylesheet (High-End Machining Factory B2B Version)
-   Project: Hojo Metal Works Corporate Site
+   CSS Design System & Stylesheet
+   Project: Hojo Metal Works Corporate Site (株式会社豊穣金属製作所)
+   Theme: Industrial Slate / Steel-Navy / Warm-Titanium
    ========================================================================== */
 
-/* Custom properties for colors in case fallback is needed */
 :root {
-  --bg-steel: #0e1117;
-  --bg-card: #161b22;
-  --border-metal: rgba(255, 255, 255, 0.12);
-  --primary-laser: #0066ff;
-  --accent-orange: #ff5500;
-  --text-main: #f0f6fc;
-  --text-muted: #8b949e;
+  --bg-steel: #0b111a;
+  --bg-band: #101824;
+  --bg-card: #141e2c;
+  --bg-elevated: #1a2638;
+  --border-metal: rgba(196, 212, 232, 0.14);
+  --border-strong: rgba(196, 212, 232, 0.24);
+  --accent-titanium: #c8a97e;
+  --accent-steel-blue: #4c9be8;
+  --accent-vermilion: #d9532f;
+  --accent-vermilion-hover: #c24523;
+  --text-main: #f1f5f9;
+  --text-secondary: #b6c2d2;
+  --text-muted: #7d8da3;
+}
+
+/* Base Typography & Precision Kerning */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-steel);
+}
+
+body {
+  font-feature-settings: "palt" 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--text-main);
+  background-color: var(--bg-steel);
+}
+
+h1, h2, h3, h4 {
+  font-feature-settings: "palt" 1;
+  letter-spacing: -0.015em;
+}
+
+.font-mono,
+.tabular-nums,
+table td,
+table th {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-serif-jp {
+  font-family: 'Shippori Mincho', serif;
+  font-feature-settings: "palt" 1;
+}
+
+/* Subtle Engineering Blueprint Grid */
+.bg-blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(196, 212, 232, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(196, 212, 232, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
 }
 
 /* Custom Scrollbar */
@@ -23,49 +68,101 @@
   background: var(--bg-steel);
 }
 ::-webkit-scrollbar-thumb {
-  background: #21262d;
-  border-radius: 4px;
+  background: #253347;
+  border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #30363d;
+  background: #354761;
 }
 
-/* Header blur effect backup */
+/* Header & Navigation */
 .backdrop-blur-md {
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 
-/* Nav link states */
+header {
+  background: linear-gradient(to bottom, rgba(11, 17, 26, 0.85), rgba(11, 17, 26, 0));
+}
+
+header.scrolled {
+  background: rgba(11, 17, 26, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom-color: var(--border-metal);
+  height: 70px;
+}
+
+header.scrolled > div {
+  height: 70px;
+}
+
 .nav-link {
   position: relative;
+  padding-bottom: 4px;
 }
+
 .nav-link::after {
   content: '';
   position: absolute;
-  bottom: -4px;
+  bottom: 0;
   left: 0;
   width: 0;
-  height: 2px;
-  background-color: var(--primary-laser);
-  transition: width 0.3s ease;
+  height: 1.5px;
+  background-color: var(--accent-titanium);
+  transition: width 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
+
 .nav-link:hover::after,
 .nav-link.active::after {
   width: 100%;
 }
+
 .nav-link.active {
   color: #ffffff !important;
 }
 
-/* Scrolled Header Style */
-header.scrolled {
-  background-color: rgba(14, 17, 23, 0.9);
-  border-bottom-color: rgba(255, 255, 255, 0.08);
-  height: 70px;
+/* Machined Surface Cards */
+.machined-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-metal);
+  box-shadow: inset 0 1px 0 rgba(241, 245, 249, 0.04);
+  transition: border-color 0.25s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
 }
-header.scrolled > div {
-  height: 70px;
+
+.machined-card:hover {
+  border-color: rgba(200, 169, 126, 0.36);
+  box-shadow:
+    inset 0 1px 0 rgba(241, 245, 249, 0.06),
+    0 12px 28px -16px rgba(0, 0, 0, 0.65);
+}
+
+/* Precision Data Tables */
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.spec-table thead th {
+  background-color: rgba(11, 17, 26, 0.55);
+  color: var(--text-muted);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--border-strong);
+  white-space: nowrap;
+}
+
+.spec-table tbody tr {
+  border-bottom: 1px solid rgba(196, 212, 232, 0.08);
+  transition: background-color 0.18s ease;
+}
+
+.spec-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.spec-table tbody tr:hover {
+  background-color: rgba(196, 212, 232, 0.03);
 }
 
 /* Infinite Logo Marquee */
@@ -73,11 +170,13 @@ header.scrolled > div {
   overflow: hidden;
   width: 100%;
 }
+
 .marquee-content {
   display: inline-flex;
-  animation: marquee-scroll 45s linear infinite;
+  animation: marquee-scroll 48s linear infinite;
   padding-left: 3rem;
 }
+
 .marquee-container:hover .marquee-content {
   animation-play-state: paused;
 }
@@ -91,61 +190,105 @@ header.scrolled > div {
   }
 }
 
-/* Bento Card glow on hover */
-.bg-card {
-  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
-}
-.bg-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 30px -15px rgba(0, 102, 255, 0.2);
+/* Filter & Quantity Toggle Buttons */
+.filter-btn {
+  background-color: var(--bg-card);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-metal);
+  transition: all 0.2s ease;
 }
 
-/* Dropzone Active states */
+.filter-btn:hover {
+  color: #ffffff;
+  border-color: var(--border-strong);
+  background-color: var(--bg-elevated);
+}
+
+.filter-btn.active {
+  background-color: rgba(76, 155, 232, 0.14);
+  color: #ffffff;
+  border-color: var(--accent-steel-blue);
+}
+
+.qty-btn {
+  background-color: var(--bg-steel);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-metal);
+  transition: all 0.2s ease;
+}
+
+.qty-btn:hover {
+  color: #ffffff;
+  border-color: var(--border-strong);
+}
+
+.qty-btn.active {
+  background-color: rgba(76, 155, 232, 0.14);
+  color: #ffffff;
+  border-color: var(--accent-steel-blue);
+}
+
+/* Form Controls */
+.field-input {
+  width: 100%;
+  background-color: var(--bg-steel);
+  border: 1px solid var(--border-metal);
+  border-radius: 6px;
+  padding: 0.75rem 0.875rem;
+  font-size: 0.875rem;
+  color: var(--text-main);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field-input::placeholder {
+  color: #5c6d84;
+}
+
+.field-input:focus {
+  outline: none;
+  border-color: var(--accent-steel-blue);
+  box-shadow: 0 0 0 3px rgba(76, 155, 232, 0.16);
+}
+
+/* Dropzone Active State */
 #dropzone.dragover {
-  border-color: var(--primary-laser) !important;
-  background-color: rgba(0, 102, 255, 0.08) !important;
+  border-color: var(--accent-steel-blue) !important;
+  background-color: rgba(76, 155, 232, 0.08) !important;
 }
 
-/* FAQ Triggers */
+/* FAQ Accordion */
+.faq-item {
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
 .faq-item.active {
-  border-color: rgba(0, 102, 255, 0.4) !important;
+  border-color: rgba(200, 169, 126, 0.38) !important;
 }
-.faq-item.active .faq-trigger i {
+
+.faq-item.active .faq-trigger .faq-chevron {
   transform: rotate(180deg);
-  color: var(--primary-laser) !important;
+  color: var(--accent-titanium) !important;
 }
 
-/* Custom transitions */
-.faq-content {
-  transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+/* Subtle Focus Ring for Keyboard Accessibility */
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-steel-blue);
+  outline-offset: 2px;
 }
 
-/* GSAP Scroll Trigger initial states */
-.gsap-reveal {
-  opacity: 0;
-  transform: translateY(20px);
-}
-
-/* Glassmorphism Button */
-.btn-glass {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(8px);
-}
-.btn-glass:hover {
-  background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(255, 255, 255, 0.15);
-}
-
-/* Mobile Navigation Panel & Backdrop Overlay (Absolute Top-Level Stacking Context) */
+/* Mobile Navigation Panel & Backdrop Overlay */
 #mobile-nav {
   position: fixed !important;
   top: 0 !important;
   bottom: 0 !important;
   right: 0 !important;
   z-index: 99999 !important;
-  background-color: #0A0D14 !important;
-  box-shadow: -10px 0 40px rgba(0, 0, 0, 0.95) !important;
+  background-color: #0b111a !important;
+  box-shadow: -12px 0 40px rgba(0, 0, 0, 0.85) !important;
 }
 
 #mobile-overlay {
@@ -155,9 +298,9 @@ header.scrolled > div {
   right: 0 !important;
   bottom: 0 !important;
   z-index: 99990 !important;
-  background-color: rgba(10, 13, 20, 0.92) !important;
-  backdrop-filter: blur(16px) !important;
-  -webkit-backdrop-filter: blur(16px) !important;
+  background-color: rgba(7, 11, 18, 0.86) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
   transition: opacity 0.3s ease !important;
 }
 

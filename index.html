@@ -6,30 +6,30 @@
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="apple-touch-icon" href="favicon.svg">
-  
+
   <!-- SEO Meta Tags -->
-  <title>【豊穣金属製作所】精密金属加工・5軸マシニング・難削材試作｜公差±1μm対応</title>
-  <meta name="description" content="アルミ・ステンレス・チタン・難削材の精密金属加工なら豊穣金属製作所。5軸マシニング・NC旋盤と三次元測定機による品質保証。試作1個から短納期対応。図面見積もり24時間以内回答。">
+  <title>株式会社豊穣金属製作所｜精密金属加工・5軸マシニング・難削材試作（公差±1μm対応）</title>
+  <meta name="description" content="アルミ・ステンレス・チタン・難削材の精密金属加工なら東京都大田区の豊穣金属製作所。マシニングセンタ・NC旋盤と恒温室の三次元測定機による品質保証。試作1個から短納期対応。図面見積もり24時間以内回答。">
   <meta name="keywords" content="金属加工, 精密金属加工, 5軸マシニング, NC旋盤, 難削材加工, 試作, 大田区, 豊穣金属製作所">
-  
+
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://up.sakuraweb.com/seisakujo/">
-  <meta property="og:title" content="【豊穣金属製作所】精密金属加工・5軸マシニング・難削材試作｜公差±1μm対応">
-  <meta property="og:description" content="アルミ・ステンレス・チタン・難削材の精密金属加工なら豊穣金属製作所。5軸マシニング・NC旋盤と三次元測定機による品質保証。試作1個から短納期対応。図面見積もり24時間以内回答。">
+  <meta property="og:title" content="株式会社豊穣金属製作所｜精密金属加工・5軸マシニング・難削材試作（公差±1μm対応）">
+  <meta property="og:description" content="アルミ・ステンレス・チタン・難削材の精密金属加工なら東京都大田区の豊穣金属製作所。マシニングセンタ・NC旋盤と恒温室の三次元測定機による品質保証。試作1個から短納期対応。図面見積もり24時間以内回答。">
   <meta property="og:image" content="https://up.sakuraweb.com/seisakujo/images/factory_workshop.webp">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://up.sakuraweb.com/seisakujo/">
-  <meta property="twitter:title" content="【豊穣金属製作所】精密金属加工・5軸マシニング・難削材試作｜公差±1μm対応">
-  <meta property="twitter:description" content="アルミ・ステンレス・チタン・難削材の精密金属加工なら豊穣金属製作所。5軸マシニング・NC旋盤と三次元測定機による品質保証。試作1個から短納期対応。図面見積もり24時間以内回答。">
+  <meta property="twitter:title" content="株式会社豊穣金属製作所｜精密金属加工・5軸マシニング・難削材試作（公差±1μm対応）">
+  <meta property="twitter:description" content="アルミ・ステンレス・チタン・難削材の精密金属加工なら東京都大田区の豊穣金属製作所。マシニングセンタ・NC旋盤と恒温室の三次元測定機による品質保証。試作1個から短納期対応。図面見積もり24時間以内回答。">
   <meta property="twitter:image" content="https://up.sakuraweb.com/seisakujo/images/factory_workshop.webp">
 
   <!-- Fonts (Google Fonts) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -38,17 +38,24 @@
       theme: {
         extend: {
           colors: {
-            steel: '#0E1117',
-            card: '#161B22',
-            laser: '#0066ff',
-            orangeAccent: '#ff5500',
-            mainText: '#f0f6fc',
-            mutedText: '#8b949e',
-            borderMetal: 'rgba(255, 255, 255, 0.12)',
+            steel: '#0b111a',
+            band: '#101824',
+            card: '#141e2c',
+            elevated: '#1a2638',
+            titanium: '#c8a97e',
+            steelBlue: '#4c9be8',
+            vermilion: '#d9532f',
+            vermilionHover: '#c24523',
+            mainText: '#f1f5f9',
+            secondaryText: '#b6c2d2',
+            mutedText: '#7d8da3',
+            borderMetal: 'rgba(196, 212, 232, 0.14)',
+            borderStrong: 'rgba(196, 212, 232, 0.24)',
           },
           fontFamily: {
             mono: ['JetBrains Mono', 'monospace'],
             sans: ['Noto Sans JP', 'sans-serif'],
+            serifJp: ['Shippori Mincho', 'serif'],
           }
         }
       }
@@ -123,238 +130,268 @@
   }
   </script>
 </head>
-<body class="bg-steel text-mainText font-sans antialiased overflow-x-hidden pb-16 lg:pb-0">
+<body class="bg-steel text-mainText font-sans antialiased overflow-x-hidden pb-20 lg:pb-0">
 
   <!-- Header & Navigation -->
   <header id="header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-transparent">
-    <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
-      <a href="#" class="flex flex-col">
-        <span class="text-xl font-black tracking-wider text-white">豊穣金属製作所</span>
-        <span class="text-[9px] font-mono tracking-widest text-laser uppercase font-bold">Precision Machining Studio</span>
+    <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center transition-all duration-300">
+      <a href="#hero" class="flex items-center gap-3 group">
+        <span class="w-8 h-8 rounded-md bg-card border border-borderStrong flex items-center justify-center flex-shrink-0">
+          <svg viewBox="0 0 32 32" class="w-5 h-5" aria-hidden="true">
+            <path d="M16 4.5L26.5 10.5V21.5L16 27.5L5.5 21.5V10.5Z" fill="none" stroke="#c8a97e" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M11 11v10M21 11v10M11 16h10" stroke="#f1f5f9" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="16" cy="16" r="1.5" fill="#d9532f"/>
+          </svg>
+        </span>
+        <span class="flex flex-col">
+          <span class="text-base sm:text-lg font-bold tracking-wider text-white leading-tight">豊穣金属製作所</span>
+          <span class="text-[10px] font-mono tracking-[0.18em] text-titanium uppercase leading-tight mt-0.5">HOJO METAL WORKS / OTA-KU</span>
+        </span>
       </a>
-      
+
       <!-- PC Nav Links -->
-      <nav class="hidden lg:flex items-center gap-8">
-        <ul class="flex gap-8 text-sm font-bold">
-          <li><a href="#" class="nav-link hover:text-white text-mutedText transition-colors" data-sec="hero">ホーム</a></li>
-          <li><a href="#capabilities" class="nav-link hover:text-white text-mutedText transition-colors" data-sec="capabilities">対応スペック</a></li>
-          <li><a href="#equipment" class="nav-link hover:text-white text-mutedText transition-colors" data-sec="equipment">設備・検査</a></li>
-          <li><a href="#portfolio" class="nav-link hover:text-white text-mutedText transition-colors" data-sec="portfolio">加工解決実績</a></li>
-          <li><a href="#manifesto" class="nav-link hover:text-white text-mutedText transition-colors" data-sec="manifesto">信念と品質</a></li>
-          <li><a href="#about" class="nav-link hover:text-white text-mutedText transition-colors" data-sec="about">会社概要</a></li>
+      <nav class="hidden lg:flex items-center gap-8" aria-label="メインナビゲーション">
+        <ul class="flex gap-7 text-[13px] font-medium">
+          <li><a href="#hero" class="nav-link hover:text-white text-secondaryText transition-colors" data-sec="hero">ホーム</a></li>
+          <li><a href="#capabilities" class="nav-link hover:text-white text-secondaryText transition-colors" data-sec="capabilities">対応スペック</a></li>
+          <li><a href="#equipment" class="nav-link hover:text-white text-secondaryText transition-colors" data-sec="equipment">設備・検査</a></li>
+          <li><a href="#portfolio" class="nav-link hover:text-white text-secondaryText transition-colors" data-sec="portfolio">加工実績</a></li>
+          <li><a href="#manifesto" class="nav-link hover:text-white text-secondaryText transition-colors" data-sec="manifesto">ものづくりへの姿勢</a></li>
+          <li><a href="#about" class="nav-link hover:text-white text-secondaryText transition-colors" data-sec="about">会社概要</a></li>
         </ul>
-        <a href="#quote-section" class="bg-orangeAccent hover:bg-orange-600 text-white font-bold px-5 py-2.5 rounded-lg text-xs flex items-center gap-2 shadow-lg shadow-orange-500/20 transition-all hover:scale-105">
-          <i data-lucide="file-up" class="w-4 h-4"></i>
-          <span>図面見積もり (24h回答)</span>
-        </a>
+        <div class="flex items-center gap-4 pl-4 border-l border-borderMetal">
+          <a href="tel:03-3741-XXXX" class="text-xs font-mono text-secondaryText hover:text-white transition-colors hidden xl:flex items-center gap-1.5">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-titanium"></i>
+            <span>03-3741-XXXX</span>
+          </a>
+          <a href="#quote-section" class="bg-vermilion hover:bg-vermilionHover text-white font-semibold px-4 py-2.5 rounded-md text-xs flex items-center gap-2 transition-colors">
+            <i data-lucide="file-up" class="w-3.5 h-3.5"></i>
+            <span>図面見積もり（24h回答）</span>
+          </a>
+        </div>
       </nav>
 
       <!-- Mobile Menu Toggle -->
-      <button class="lg:hidden flex flex-col justify-center items-center gap-1.5 w-11 h-11 p-2.5 rounded-lg border border-borderMetal/50 bg-card/80 relative z-50 hover:bg-card transition-colors" id="menu-toggle" aria-label="メニュー開閉">
-        <span class="w-6 h-0.5 bg-white transition-all duration-300" id="bar1"></span>
-        <span class="w-5 h-0.5 bg-white transition-all duration-300" id="bar2"></span>
-        <span class="w-6 h-0.5 bg-white transition-all duration-300" id="bar3"></span>
+      <button type="button" class="lg:hidden flex flex-col justify-center items-center gap-1.5 w-11 h-11 p-2.5 rounded-md border border-borderMetal bg-card/90 relative z-50 hover:border-borderStrong transition-colors" id="menu-toggle" aria-label="メニュー開閉" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="w-5 h-0.5 bg-white transition-all duration-300" id="bar1"></span>
+        <span class="w-4 h-0.5 bg-white transition-all duration-300" id="bar2"></span>
+        <span class="w-5 h-0.5 bg-white transition-all duration-300" id="bar3"></span>
       </button>
     </div>
   </header>
 
-  <!-- Mobile Nav Panel (Placed at body root level for absolute top-level z-index) -->
-  <div id="mobile-nav" class="fixed inset-y-0 right-0 w-80 border-l border-borderMetal transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden flex flex-col p-8 pt-28 justify-between">
-    <ul class="flex flex-col gap-6 text-lg font-bold">
-      <li><a href="#" class="nav-link hover:text-white text-mutedText block py-2" data-sec="hero">ホーム</a></li>
-      <li><a href="#capabilities" class="nav-link hover:text-white text-mutedText block py-2" data-sec="capabilities">対応スペック</a></li>
-      <li><a href="#equipment" class="nav-link hover:text-white text-mutedText block py-2" data-sec="equipment">設備・検査</a></li>
-      <li><a href="#portfolio" class="nav-link hover:text-white text-mutedText block py-2" data-sec="portfolio">加工解決実績</a></li>
-      <li><a href="#manifesto" class="nav-link hover:text-white text-mutedText block py-2" data-sec="manifesto">信念と品質</a></li>
-      <li><a href="#about" class="nav-link hover:text-white text-mutedText block py-2" data-sec="about">会社概要</a></li>
-    </ul>
-    <a href="#quote-section" id="mobile-menu-cta" class="bg-orangeAccent hover:bg-orange-600 text-white font-bold py-4 rounded-xl text-center flex items-center justify-center gap-2 shadow-lg shadow-orange-500/20">
-      <i data-lucide="file-up" class="w-5 h-5"></i>
-      <span>図面見積もり (24h回答)</span>
-    </a>
+  <!-- Mobile Nav Panel -->
+  <div id="mobile-nav" class="fixed inset-y-0 right-0 w-80 max-w-[85vw] border-l border-borderMetal transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden flex flex-col p-8 pt-24 justify-between">
+    <div>
+      <p class="text-[10px] font-mono tracking-[0.2em] text-titanium uppercase mb-6">Navigation</p>
+      <ul class="flex flex-col gap-1 text-base font-medium">
+        <li><a href="#hero" class="nav-link hover:text-white text-secondaryText block py-3 border-b border-borderMetal/60" data-sec="hero">ホーム</a></li>
+        <li><a href="#capabilities" class="nav-link hover:text-white text-secondaryText block py-3 border-b border-borderMetal/60" data-sec="capabilities">対応スペック</a></li>
+        <li><a href="#equipment" class="nav-link hover:text-white text-secondaryText block py-3 border-b border-borderMetal/60" data-sec="equipment">設備・検査</a></li>
+        <li><a href="#portfolio" class="nav-link hover:text-white text-secondaryText block py-3 border-b border-borderMetal/60" data-sec="portfolio">加工実績</a></li>
+        <li><a href="#manifesto" class="nav-link hover:text-white text-secondaryText block py-3 border-b border-borderMetal/60" data-sec="manifesto">ものづくりへの姿勢</a></li>
+        <li><a href="#about" class="nav-link hover:text-white text-secondaryText block py-3" data-sec="about">会社概要</a></li>
+      </ul>
+    </div>
+    <div class="space-y-3 pt-6 border-t border-borderMetal">
+      <a href="tel:03-3741-XXXX" class="w-full bg-card border border-borderMetal text-white font-mono text-xs py-3.5 rounded-md flex items-center justify-center gap-2">
+        <i data-lucide="phone" class="w-4 h-4 text-titanium"></i>
+        <span>03-3741-XXXX</span>
+      </a>
+      <a href="#quote-section" id="mobile-menu-cta" class="w-full bg-vermilion hover:bg-vermilionHover text-white font-semibold py-3.5 rounded-md text-xs text-center flex items-center justify-center gap-2">
+        <i data-lucide="file-up" class="w-4 h-4"></i>
+        <span>図面見積もり（24h回答）</span>
+      </a>
+    </div>
   </div>
   <!-- Mobile Nav Overlay -->
   <div id="mobile-overlay" class="fixed inset-0 hidden inactive"></div>
 
   <!-- Hero Section -->
-  <section class="min-h-screen relative flex items-center justify-center px-6 pt-20 bg-steel overflow-hidden" id="hero">
-    <!-- Video/Image Background Overlay -->
+  <section class="min-h-[92vh] relative flex items-center px-6 pt-28 pb-16 lg:pt-32 lg:pb-20 bg-steel overflow-hidden" id="hero">
+    <!-- Background Image & Technical Overlay -->
     <div class="absolute inset-0 z-0">
-      <div class="absolute inset-0 bg-gradient-to-b from-[#0E1117]/40 via-[#0E1117]/65 to-[#0E1117] z-10"></div>
-      <img src="images/factory_workshop.webp" alt="豊穣金属製作所の現場" class="w-full h-full object-cover filter brightness-90 opacity-90">
-      <!-- Animated Laser Light Grid Effect -->
-      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-900/20 via-transparent to-transparent opacity-70 z-0"></div>
+      <img src="images/factory_workshop.webp" alt="豊穣金属製作所の機械加工現場" class="w-full h-full object-cover object-center opacity-50">
+      <div class="absolute inset-0 bg-gradient-to-r from-[#0b111a]/95 via-[#0b111a]/80 to-[#0b111a]/55"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-[#0b111a] via-transparent to-[#0b111a]/60"></div>
+      <div class="absolute inset-0 bg-blueprint-grid opacity-70"></div>
     </div>
 
-    <div class="relative z-10 max-w-7xl mx-auto w-full flex flex-col items-center text-center mt-8">
-      <!-- ISO & Specs Badge -->
-      <div class="inline-flex flex-wrap justify-center items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/30 text-xs font-mono text-blue-400 mb-6">
-        <div class="flex items-center gap-1.5">
-          <i data-lucide="shield-check" class="w-3.5 h-3.5 text-blue-400"></i>
-          <span>ISO9001認証取得</span>
+    <div class="relative z-10 max-w-7xl mx-auto w-full">
+      <div class="max-w-3xl">
+        <!-- Credentials Strip -->
+        <div class="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-3.5 py-1.5 rounded bg-card/85 border border-borderStrong text-[11px] font-mono text-secondaryText mb-7">
+          <span class="inline-flex items-center gap-1.5 text-titanium font-medium">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+            ISO9001認証取得
+          </span>
+          <span class="text-borderStrong" aria-hidden="true">|</span>
+          <span class="text-white">公差 ±0.001mm（±1μm）対応</span>
+          <span class="text-borderStrong" aria-hidden="true">|</span>
+          <span>試作1個〜量産</span>
+          <span class="text-borderStrong hidden sm:inline" aria-hidden="true">|</span>
+          <span class="hidden sm:inline">昭和53年創業・大田区</span>
         </div>
-        <span class="hidden sm:inline text-blue-500/40">|</span>
-        <span>公差 ±0.001mm 対応</span>
-        <span class="hidden sm:inline text-blue-500/40">|</span>
-        <span>試作1個〜量産</span>
-      </div>
 
-      <!-- Main Headline -->
-      <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight text-white max-w-4xl leading-snug sm:leading-tight">
-        <span class="block">精度±0.001mm。</span>
-        <span class="block sm:inline">他社で断られた<span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-sky-200 to-white">難形状・</span></span><span class="inline-block text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-sky-200 to-white">難削材</span><span class="inline-block">を形にする。</span>
-      </h1>
+        <!-- Main Headline -->
+        <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-bold text-white leading-[1.24] tracking-tight">
+          <span class="block font-mono text-titanium text-lg sm:text-xl md:text-2xl font-semibold tracking-normal mb-3">TOLERANCE ±0.001mm</span>
+          他社で断られた難形状・難削材を、<br class="hidden sm:inline">図面どおりに削り出す。
+        </h1>
 
-      <p class="text-sm sm:text-base md:text-lg text-gray-300 max-w-3xl mt-6 leading-relaxed">
-        <span class="inline-block">試作1個から量産まで。</span>
-        <span class="inline-block">最新マシニング・NC旋盤と</span>
-        <span class="inline-block">三次元測定機を備え、</span>
-        <span class="inline-block">大田区で昭和53年から蓄積された</span>
-        <span class="inline-block">職人歴40年のノウハウで、</span>
-        <span class="inline-block">設計者・購買調達担当者の</span>
-        <span class="inline-block">要求限界に応えます。</span>
-      </p>
+        <p class="text-sm sm:text-base text-secondaryText max-w-2xl mt-6 leading-[1.85]">
+          昭和53年、東京都大田区で旋盤1台から始まった町工場です。立形マシニングセンタ・NC旋盤・複合加工機と、20℃恒温室に備えた三次元測定機により、アルミの薄肉部品からチタン・インコネルまで試作1個より一貫対応します。
+        </p>
 
-      <!-- CTA Buttons -->
-      <div class="flex flex-col sm:flex-row gap-4 mt-8 w-full sm:w-auto">
-        <a href="#quote-section" class="bg-orangeAccent hover:bg-orange-600 text-white font-bold px-8 py-4 rounded-xl text-sm flex items-center justify-center gap-2 shadow-lg shadow-orange-500/25 transition-all hover:scale-105">
-          <i data-lucide="file-up" class="w-5 h-5"></i>
-          <span>【無料】図面を送って見積もりを取る</span>
-        </a>
-        <a href="#capabilities" class="bg-white/5 border border-borderMetal hover:bg-white/10 text-white font-bold px-8 py-4 rounded-xl text-sm flex items-center justify-center gap-2 transition-all hover:scale-105">
-          <i data-lucide="wrench" class="w-5 h-5"></i>
-          <span>当社の加工スペックを見る</span>
-        </a>
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row gap-3.5 mt-9">
+          <a href="#quote-section" class="bg-vermilion hover:bg-vermilionHover text-white font-semibold px-7 py-4 rounded-md text-sm flex items-center justify-center gap-2.5 transition-colors">
+            <i data-lucide="file-up" class="w-4 h-4"></i>
+            <span>図面を送って見積もりを依頼する</span>
+          </a>
+          <a href="#capabilities" class="bg-card/80 border border-borderStrong hover:bg-elevated text-white font-medium px-7 py-4 rounded-md text-sm flex items-center justify-center gap-2.5 transition-colors">
+            <i data-lucide="ruler" class="w-4 h-4 text-titanium"></i>
+            <span>対応材質・加工スペックを見る</span>
+          </a>
+        </div>
+        <p class="text-xs text-mutedText mt-3.5 font-mono">
+          お見積り無料 / STEP・DXF・PDF対応 / 原則24時間以内に代表・豊穣が直接ご回答
+        </p>
       </div>
 
       <!-- Spec Highlights Bar -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl w-full mt-16 p-6 bg-card/80 border border-borderMetal rounded-xl backdrop-blur-md">
-        <div class="flex flex-col items-center md:items-start text-center md:text-left border-r border-borderMetal/50 last:border-r-0 pr-2">
-          <span class="text-[10px] uppercase font-mono tracking-widest text-mutedText">対応材質</span>
-          <span class="text-sm font-bold text-white mt-1">チタン / インコネル / SUS / アルミ / 樹脂</span>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-borderMetal border border-borderMetal rounded-md overflow-hidden mt-14 lg:mt-16">
+        <div class="bg-card/95 p-5">
+          <span class="text-[10px] uppercase font-mono tracking-[0.16em] text-titanium block">Materials / 対応材質</span>
+          <span class="text-sm font-semibold text-white mt-1.5 block leading-snug">チタン / インコネル / SUS / アルミ / 樹脂</span>
         </div>
-        <div class="flex flex-col items-center md:items-start text-center md:text-left border-r border-borderMetal/50 last:border-r-0 pr-2">
-          <span class="text-[10px] uppercase font-mono tracking-widest text-mutedText">加工可能サイズ</span>
-          <span class="text-sm font-bold text-white mt-1 font-mono">Max X:1050 / Y:530 / Z:510 mm</span>
+        <div class="bg-card/95 p-5">
+          <span class="text-[10px] uppercase font-mono tracking-[0.16em] text-titanium block">Max Stroke / 加工可能サイズ</span>
+          <span class="text-sm font-semibold text-white mt-1.5 block font-mono">X:1050 × Y:530 × Z:510 mm</span>
         </div>
-        <div class="flex flex-col items-center md:items-start text-center md:text-left border-r border-borderMetal/50 last:border-r-0 pr-2">
-          <span class="text-[10px] uppercase font-mono tracking-widest text-mutedText">主要機械</span>
-          <span class="text-sm font-bold text-white mt-1">マシニングセンタ / NC旋盤 / 三次元測定機</span>
+        <div class="bg-card/95 p-5">
+          <span class="text-[10px] uppercase font-mono tracking-[0.16em] text-titanium block">Equipment / 主要機械</span>
+          <span class="text-sm font-semibold text-white mt-1.5 block leading-snug">マシニングセンタ / NC旋盤 / 三次元測定機</span>
         </div>
-        <div class="flex flex-col items-center md:items-start text-center md:text-left border-r border-borderMetal/50 last:border-r-0 pr-2">
-          <span class="text-[10px] uppercase font-mono tracking-widest text-mutedText">納期回答スピード</span>
-          <span class="text-sm font-bold text-laser mt-1 font-mono">24時間以内回答 (特急即日可)</span>
+        <div class="bg-card/95 p-5">
+          <span class="text-[10px] uppercase font-mono tracking-[0.16em] text-titanium block">Response / 見積回答</span>
+          <span class="text-sm font-semibold text-steelBlue mt-1.5 block font-mono">24時間以内回答（特急即日相談可）</span>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Social Proof Marquee Section -->
-  <section class="py-10 bg-[#0A0D14] border-y border-borderMetal overflow-hidden relative">
-    <div class="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-[#0A0D14] to-transparent z-10 pointer-events-none"></div>
-    <div class="absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-[#0A0D14] to-transparent z-10 pointer-events-none"></div>
-    <div class="max-w-7xl mx-auto px-6 mb-3 text-center">
-      <span class="text-xs uppercase font-mono tracking-widest text-mutedText font-bold">主要取引先・協力実績</span>
+  <section class="py-8 bg-band border-y border-borderMetal overflow-hidden relative" aria-label="主要取引先・協力実績">
+    <div class="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-[#101824] to-transparent z-10 pointer-events-none"></div>
+    <div class="absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-[#101824] to-transparent z-10 pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-6 mb-3 flex items-center justify-center gap-3">
+      <span class="h-px w-8 bg-borderStrong"></span>
+      <span class="text-[11px] uppercase font-mono tracking-[0.18em] text-mutedText font-medium">主要取引先・納入分野</span>
+      <span class="h-px w-8 bg-borderStrong"></span>
     </div>
-    
-    <!-- Infinite Marquee Track -->
+
     <div class="marquee-container flex whitespace-nowrap overflow-hidden">
-      <div class="marquee-content flex gap-12 text-sm font-black text-mutedText/40 items-center select-none uppercase tracking-wider">
+      <div class="marquee-content flex gap-10 text-xs sm:text-sm font-medium text-secondaryText/60 items-center select-none tracking-wide">
         <span>〇〇精機株式会社</span>
-        <span class="w-1.5 h-1.5 bg-laser rounded-full"></span>
+        <span class="w-1 h-1 bg-titanium/70 rounded-full"></span>
         <span>〇〇重工業株式会社</span>
-        <span class="w-1.5 h-1.5 bg-laser rounded-full"></span>
+        <span class="w-1 h-1 bg-titanium/70 rounded-full"></span>
         <span>東京工業大学 研究室</span>
-        <span class="w-1.5 h-1.5 bg-laser rounded-full"></span>
+        <span class="w-1 h-1 bg-titanium/70 rounded-full"></span>
         <span>大手航空宇宙関連部品メーカー</span>
-        <span class="w-1.5 h-1.5 bg-laser rounded-full"></span>
+        <span class="w-1 h-1 bg-titanium/70 rounded-full"></span>
         <span>精密光学機器・医療検査装置メーカー</span>
-        <span class="w-1.5 h-1.5 bg-laser rounded-full"></span>
+        <span class="w-1 h-1 bg-titanium/70 rounded-full"></span>
         <span>研究開発スタートアップ各社</span>
-        <span class="w-1.5 h-1.5 bg-laser rounded-full"></span>
+        <span class="w-1 h-1 bg-titanium/70 rounded-full"></span>
       </div>
-      <!-- Duplicate for seamless loop -->
-      <div class="marquee-content flex gap-12 text-sm font-black text-mutedText/40 items-center select-none uppercase tracking-wider" aria-hidden="true">
+      <div class="marquee-content flex gap-10 text-xs sm:text-sm font-medium text-secondaryText/60 items-center select-none tracking-wide" aria-hidden="true">
         <span>〇〇精機株式会社</span>
-        <span class="w-1.5 h-1.5 bg-laser rounded-full"></span>
+        <span class="w-1 h-1 bg-titanium/70 rounded-full"></span>
         <span>〇〇重工業株式会社</span>
-        <span class="w-1.5 h-1.5 bg-laser rounded-full"></span>
+        <span class="w-1 h-1 bg-titanium/70 rounded-full"></span>
         <span>東京工業大学 研究室</span>
-        <span class="w-1.5 h-1.5 bg-laser rounded-full"></span>
+        <span class="w-1 h-1 bg-titanium/70 rounded-full"></span>
         <span>大手航空宇宙関連部品メーカー</span>
-        <span class="w-1.5 h-1.5 bg-laser rounded-full"></span>
+        <span class="w-1 h-1 bg-titanium/70 rounded-full"></span>
         <span>精密光学機器・医療検査装置メーカー</span>
-        <span class="w-1.5 h-1.5 bg-laser rounded-full"></span>
+        <span class="w-1 h-1 bg-titanium/70 rounded-full"></span>
         <span>研究開発スタートアップ各社</span>
-        <span class="w-1.5 h-1.5 bg-laser rounded-full"></span>
+        <span class="w-1 h-1 bg-titanium/70 rounded-full"></span>
       </div>
     </div>
   </section>
 
-  <!-- Capability Matrix (対応スペック) Section -->
-  <section class="py-24 max-w-7xl mx-auto px-6 scroll-mt-20" id="capabilities">
-    <div class="text-center max-w-3xl mx-auto mb-16">
-      <span class="text-xs uppercase font-mono tracking-widest text-laser font-bold">Capabilities</span>
-      <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2">加工可能スペック詳細</h2>
-      <p class="text-sm text-mutedText mt-4">設計者の図面要求に即座に応えられるか、当社の材質・公差・加工限界を明確に提示します。</p>
+  <!-- 01. Capability Matrix (対応スペック) Section -->
+  <section class="py-24 lg:py-28 max-w-7xl mx-auto px-6 scroll-mt-20" id="capabilities">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 mb-12 border-b border-borderMetal">
+      <div>
+        <span class="text-xs font-mono tracking-[0.18em] text-titanium uppercase font-semibold">01 / Capabilities</span>
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white mt-2">加工可能スペック詳細</h2>
+      </div>
+      <p class="text-sm text-secondaryText max-w-xl leading-relaxed">
+        図面の要求仕様に対応できるか一目で判断いただけるよう、対応材質・公差目安・最大加工寸法・図面データ管理体制を明記しています。
+      </p>
     </div>
 
-    <!-- Bento Grid Structure -->
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
       <!-- Card 1: 対応材質と加工精度 (2 Cols Span) -->
-      <div class="md:col-span-2 bg-card border border-borderMetal rounded-2xl p-8 hover:border-laser/50 transition-all duration-300 relative group overflow-hidden">
-        <div class="absolute -right-16 -top-16 w-40 h-40 bg-laser/5 rounded-full filter blur-xl group-hover:bg-laser/10 transition-all duration-300"></div>
-        <div class="flex items-center gap-3 mb-6">
-          <div class="p-2.5 rounded-lg bg-laser/10 border border-laser/20 text-laser">
-            <i data-lucide="cpu" class="w-6 h-6"></i>
+      <div class="lg:col-span-2 machined-card rounded-lg p-6 sm:p-8">
+        <div class="flex items-center justify-between gap-4 mb-6">
+          <div class="flex items-center gap-3">
+            <div class="p-2 rounded-md bg-steel border border-borderMetal text-titanium">
+              <i data-lucide="layers" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white">対応材質と加工公差の目安</h3>
+              <span class="text-[11px] font-mono text-mutedText">Materials &amp; Precision Tolerances</span>
+            </div>
           </div>
-          <div>
-            <h3 class="text-xl font-bold text-white">対応材質と加工精度限界</h3>
-            <span class="text-[10px] font-mono text-mutedText">Materials & Precision Tolerances</span>
-          </div>
+          <span class="hidden sm:inline-block text-[11px] font-mono text-steelBlue px-2.5 py-1 rounded bg-steelBlue/10 border border-steelBlue/25">単位：mm</span>
         </div>
-        
-        <div class="overflow-x-auto">
-          <table class="w-full text-left text-xs font-mono border-collapse">
+
+        <div class="overflow-x-auto -mx-2 px-2">
+          <table class="spec-table text-left text-xs sm:text-[13px]">
             <thead>
-              <tr class="border-b border-borderMetal pb-2 text-gray-300">
-                <th class="py-3 font-medium">材質区分</th>
-                <th class="py-3 font-medium">代表的な鋼種・金属</th>
-                <th class="py-3 font-medium text-center">加工公差限界</th>
-                <th class="py-3 font-medium">得意な形状・加工内容 / 技術的特徴</th>
+              <tr>
+                <th class="py-3 px-3">材質区分</th>
+                <th class="py-3 px-3">代表的な鋼種・金属</th>
+                <th class="py-3 px-3 text-center">加工公差目安</th>
+                <th class="py-3 px-3">得意な形状・加工上の工夫</th>
               </tr>
             </thead>
-            <tbody class="divide-y divide-borderMetal/50 text-gray-300">
+            <tbody class="text-secondaryText">
               <tr>
-                <td class="py-4 font-bold text-white">アルミ合金</td>
-                <td class="py-4">A5052, A7075, A6061, A2017</td>
-                <td class="py-4 text-center font-bold text-laser">±0.005mm</td>
-                <td class="py-4 leading-relaxed">肉厚0.5mmまでの極限薄肉切削や、3D曲面の高速削り出し。切削変形を抑えるための独自の熱応力対策冶具による精度管理を行います。</td>
+                <td class="py-4 px-3 font-semibold text-white whitespace-nowrap">アルミ合金</td>
+                <td class="py-4 px-3 font-mono text-xs text-mainText">A5052, A7075, A6061, A2017</td>
+                <td class="py-4 px-3 text-center font-mono font-semibold text-steelBlue whitespace-nowrap">±0.005mm</td>
+                <td class="py-4 px-3 leading-relaxed">肉厚0.5mmまでの薄肉切削や3D曲面の削り出し。切削変形を抑える専用治具と応力解放の工程設計で寸法を安定させます。</td>
               </tr>
               <tr>
-                <td class="py-4 font-bold text-white">ステンレス</td>
-                <td class="py-4">SUS304, SUS316L, SUS430, SUS303</td>
-                <td class="py-4 text-center font-bold text-laser">±0.008mm</td>
-                <td class="py-4 leading-relaxed">粘り気があり加工硬化しやすいSUS材の削り出し。極小ピンの微細加工（φ0.2mm〜）においてバリの発生を極限まで抑えた高クリーンパーツを提供。</td>
+                <td class="py-4 px-3 font-semibold text-white whitespace-nowrap">ステンレス</td>
+                <td class="py-4 px-3 font-mono text-xs text-mainText">SUS304, SUS316L, SUS430, SUS303</td>
+                <td class="py-4 px-3 text-center font-mono font-semibold text-steelBlue whitespace-nowrap">±0.008mm</td>
+                <td class="py-4 px-3 leading-relaxed">粘りがあり加工硬化しやすいSUS材の削り出し。φ0.2mmからの極小ピン加工でもバリを抑え、清浄度が求められる部品に対応します。</td>
               </tr>
               <tr>
-                <td class="py-4 font-bold text-white">難削材・チタン</td>
-                <td class="py-4">純チタン, 64チタン, インコネル, ハステロイ</td>
-                <td class="py-4 text-center font-bold text-laser">±0.010mm</td>
-                <td class="py-4 leading-relaxed">超硬コーティング工具とスピンドルスルークーラント（内部冷却）を活用。熱変位を極限まで抑え込み、航空宇宙・研究開発機器に必要な形状公差を実現します。</td>
+                <td class="py-4 px-3 font-semibold text-white whitespace-nowrap">難削材・チタン</td>
+                <td class="py-4 px-3 font-mono text-xs text-mainText">純チタン, 64チタン, インコネル, ハステロイ</td>
+                <td class="py-4 px-3 text-center font-mono font-semibold text-steelBlue whitespace-nowrap">±0.010mm</td>
+                <td class="py-4 px-3 leading-relaxed">超硬コーティング工具とスピンドルスルークーラント（内部冷却）を使用。加工熱による変位を抑え、航空宇宙・研究機器向けの形状公差を満たします。</td>
               </tr>
               <tr>
-                <td class="py-4 font-bold text-white">一般鋼・真鍮</td>
-                <td class="py-4">S45C, SCM440, SS400, C3604, 真鍮</td>
-                <td class="py-4 text-center font-bold text-laser">±0.005mm</td>
-                <td class="py-4 leading-relaxed">マシニング・NC旋盤の複合加工。熱処理前後の旋盤での寸法仕上げ。シャフト・同軸度の幾何公差をミクロン単位で保証。</td>
+                <td class="py-4 px-3 font-semibold text-white whitespace-nowrap">一般鋼・真鍮</td>
+                <td class="py-4 px-3 font-mono text-xs text-mainText">S45C, SCM440, SS400, C3604, 真鍮</td>
+                <td class="py-4 px-3 text-center font-mono font-semibold text-steelBlue whitespace-nowrap">±0.005mm</td>
+                <td class="py-4 px-3 leading-relaxed">マシニング・NC旋盤による複合加工および熱処理前後の仕上げ切削。シャフトや同軸度の幾何公差をミクロン単位で管理します。</td>
               </tr>
               <tr>
-                <td class="py-4 font-bold text-white">エンジニアプラスチック</td>
-                <td class="py-4">POM(ジュラコン), PEEK, アクリル, MCナイロン</td>
-                <td class="py-4 text-center font-bold text-laser">±0.015mm</td>
-                <td class="py-4 leading-relaxed">熱膨張による寸法ズレを完全にコントロールするため、加工環境の温度変化を最小限に抑えた恒温管理での削り出しを行います。</td>
+                <td class="py-4 px-3 font-semibold text-white whitespace-nowrap">エンジニアプラスチック</td>
+                <td class="py-4 px-3 font-mono text-xs text-mainText">POM（ジュラコン）, PEEK, アクリル, MCナイロン</td>
+                <td class="py-4 px-3 text-center font-mono font-semibold text-steelBlue whitespace-nowrap">±0.015mm</td>
+                <td class="py-4 px-3 leading-relaxed">温度変化による膨張・収縮を抑えるため、室温管理のもとで切削条件を調整し、安定した寸法で仕上げます。</td>
               </tr>
             </tbody>
           </table>
@@ -362,551 +399,558 @@
       </div>
 
       <!-- Card 2: 加工可能サイズ詳細 (1 Col Span) -->
-      <div class="bg-card border border-borderMetal rounded-2xl p-8 hover:border-laser/50 transition-all duration-300 relative group overflow-hidden flex flex-col justify-between">
-        <div class="absolute -right-16 -top-16 w-40 h-40 bg-laser/5 rounded-full filter blur-xl group-hover:bg-laser/10 transition-all duration-300"></div>
+      <div class="machined-card rounded-lg p-6 sm:p-8 flex flex-col justify-between">
         <div>
           <div class="flex items-center gap-3 mb-6">
-            <div class="p-2.5 rounded-lg bg-laser/10 border border-laser/20 text-laser">
-              <i data-lucide="scale" class="w-6 h-6"></i>
+            <div class="p-2 rounded-md bg-steel border border-borderMetal text-titanium">
+              <i data-lucide="ruler" class="w-5 h-5"></i>
             </div>
             <div>
-              <h3 class="text-xl font-bold text-white">加工可能サイズ詳細</h3>
-              <span class="text-[10px] font-mono text-gray-300">Max Machining Dimensions</span>
+              <h3 class="text-lg font-bold text-white">加工可能サイズ詳細</h3>
+              <span class="text-[11px] font-mono text-mutedText">Max Machining Dimensions</span>
             </div>
           </div>
-          
-          <div class="space-y-4">
-            <div class="border-b border-borderMetal/50 pb-3">
-              <span class="text-sm font-bold text-gray-200 block mb-1">マシニング加工 (立形)</span>
-              <span class="text-lg font-bold text-white font-mono">1,050 × 530 × 510 mm</span>
-              <span class="text-xs text-gray-400 block mt-0.5">※テーブル許容質量 800kg まで対応</span>
+
+          <div class="space-y-5">
+            <div class="border-b border-borderMetal pb-4">
+              <span class="text-xs font-medium text-secondaryText block mb-1">マシニング加工（立形）</span>
+              <span class="text-lg font-semibold text-white font-mono">1,050 × 530 × 510 mm</span>
+              <span class="text-xs text-mutedText block mt-1">テーブル許容質量 800kg まで対応</span>
             </div>
-            <div class="border-b border-borderMetal/50 pb-3">
-              <span class="text-sm font-bold text-gray-200 block mb-1">NC旋盤加工 (丸物)</span>
-              <span class="text-lg font-bold text-white font-mono">最大径 φ350mm × 長さ 500mm</span>
-              <span class="text-xs text-gray-400 block mt-0.5">※棒材供給仕様: 主軸貫通孔径 φ80mm</span>
+            <div class="border-b border-borderMetal pb-4">
+              <span class="text-xs font-medium text-secondaryText block mb-1">NC旋盤加工（丸物）</span>
+              <span class="text-lg font-semibold text-white font-mono">最大径 φ350 × 長さ 500 mm</span>
+              <span class="text-xs text-mutedText block mt-1">棒材供給仕様：主軸貫通孔径 φ80mm</span>
             </div>
             <div>
-              <span class="text-sm font-bold text-gray-200 block mb-1">微細切削加工限界</span>
-              <span class="text-lg font-bold text-laser font-mono">極小ピン φ0.2mm〜</span>
-              <span class="text-xs text-gray-400 block mt-0.5">※0.1mm以下の削り出しもご相談ください</span>
+              <span class="text-xs font-medium text-secondaryText block mb-1">微細切削加工</span>
+              <span class="text-lg font-semibold text-steelBlue font-mono">極小ピン φ0.2mm〜</span>
+              <span class="text-xs text-mutedText block mt-1">φ0.1mm以下の削り出しもご相談ください</span>
             </div>
           </div>
         </div>
-        
-        <div class="mt-6 pt-4 border-t border-borderMetal/50 text-xs text-gray-400 leading-relaxed">
-          ※幾何公差指定（真円度、同軸度、直角度など）は **ミクロン（μm）単位** での測定成績書によるデータ裏付けが可能です。
+
+        <div class="mt-6 pt-4 border-t border-borderMetal text-xs text-secondaryText leading-relaxed">
+          真円度・同軸度・直角度などの幾何公差指定は、<strong class="text-white font-semibold">ミクロン（μm）単位</strong>の測定成績書で数値をお示しできます。
         </div>
       </div>
 
-      <!-- Card 3: 幾何公差と3D CADデータ (1 Col Span) -->
-      <div class="bg-card border border-borderMetal rounded-2xl p-8 hover:border-laser/50 transition-all duration-300 relative group overflow-hidden flex flex-col justify-between">
-        <div class="absolute -right-16 -top-16 w-40 h-40 bg-laser/5 rounded-full filter blur-xl group-hover:bg-laser/10 transition-all duration-300"></div>
+      <!-- Card 3: 図面サポート体制 (1 Col Span) -->
+      <div class="machined-card rounded-lg p-6 sm:p-8 flex flex-col justify-between">
         <div>
           <div class="flex items-center gap-3 mb-6">
-            <div class="p-2.5 rounded-lg bg-laser/10 border border-laser/20 text-laser">
-              <i data-lucide="wrench" class="w-6 h-6"></i>
+            <div class="p-2 rounded-md bg-steel border border-borderMetal text-titanium">
+              <i data-lucide="wrench" class="w-5 h-5"></i>
             </div>
             <div>
-              <h3 class="text-xl font-bold text-white">図面サポート体制</h3>
-              <span class="text-[10px] font-mono text-gray-300">Technical Drawing Support</span>
+              <h3 class="text-lg font-bold text-white">図面・CADサポート体制</h3>
+              <span class="text-[11px] font-mono text-mutedText">Technical Drawing Support</span>
             </div>
           </div>
-          
-          <div class="space-y-4 text-sm text-gray-300 leading-relaxed">
+
+          <dl class="space-y-4 text-xs sm:text-[13px] text-secondaryText leading-relaxed">
             <div>
-              <span class="font-bold text-white block mb-1">● 対応3D CAD形式</span>
-              <span>STEP (.step, .stp) / IGES (.iges, .igs) / Parasolid (.x_t) / DXF / DWG / SolidWorks (.sldprt)</span>
+              <dt class="font-semibold text-white mb-1 flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-titanium"></span>
+                対応3D CAD形式
+              </dt>
+              <dd class="pl-3.5 font-mono text-xs text-secondaryText">STEP (.step, .stp) / IGES (.iges, .igs) / Parasolid (.x_t) / DXF / DWG / SolidWorks (.sldprt)</dd>
             </div>
             <div>
-              <span class="font-bold text-white block mb-1">● 図面作成サポート</span>
-              <span>3Dデータのみから部品バラ図を当社で起こし、最適な幾何公差やネジ加工位置を設計者と擦り合わせて加工します。</span>
+              <dt class="font-semibold text-white mb-1 flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-titanium"></span>
+                3Dデータからの図面起こし
+              </dt>
+              <dd class="pl-3.5">3Dモデルのみのご支給でも、当社で部品図を作成し、必要な公差やねじ穴仕様を設計ご担当者様と確認したうえで加工に入ります。</dd>
             </div>
             <div>
-              <span class="font-bold text-white block mb-1">● 幾何公差保証範囲</span>
-              <span>平面度 0.005mm以下 / 同軸度 0.008mm以下 / 位置度 0.010mm以下を三次元測定で検査します。</span>
+              <dt class="font-semibold text-white mb-1 flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-titanium"></span>
+                幾何公差の保証目安
+              </dt>
+              <dd class="pl-3.5 font-mono text-xs text-secondaryText">平面度 0.005mm以下 / 同軸度 0.008mm以下 / 位置度 0.010mm以下（三次元測定機にて検査）</dd>
             </div>
-          </div>
+          </dl>
         </div>
-        
-        <div class="mt-6 pt-4 border-t border-borderMetal/50 flex justify-between items-center bg-steel/50 px-3 py-2.5 rounded border border-borderMetal/30">
-          <span class="text-xs text-white">試作対応数量</span>
-          <span class="text-xs font-mono font-bold text-laser">1個 〜 小ロット（〜50個）</span>
+
+        <div class="mt-6 flex justify-between items-center bg-steel px-4 py-3 rounded-md border border-borderMetal">
+          <span class="text-xs text-secondaryText">試作対応数量</span>
+          <span class="text-xs font-mono font-semibold text-titanium">1個 〜 小ロット（〜50個）</span>
         </div>
       </div>
 
       <!-- Card 4: 秘密保持と安全なデータ管理 (2 Cols Span) -->
-      <div class="md:col-span-2 bg-card border border-borderMetal rounded-2xl p-8 hover:border-laser/50 transition-all duration-300 relative group overflow-hidden flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
-        <div class="absolute -right-16 -top-16 w-40 h-40 bg-laser/5 rounded-full filter blur-xl group-hover:bg-laser/10 transition-all duration-300"></div>
-        <div class="max-w-md">
+      <div class="lg:col-span-2 machined-card rounded-lg p-6 sm:p-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+        <div class="max-w-lg">
           <div class="flex items-center gap-3 mb-4">
-            <div class="p-2.5 rounded-lg bg-laser/10 border border-laser/20 text-laser">
-              <i data-lucide="shield-check" class="w-6 h-6"></i>
+            <div class="p-2 rounded-md bg-steel border border-borderMetal text-titanium">
+              <i data-lucide="lock" class="w-5 h-5"></i>
             </div>
             <div>
-              <h3 class="text-xl font-bold text-white">徹底した図面データ管理とセキュリティ</h3>
-              <span class="text-[10px] font-mono text-gray-300">B2B Information Security Standard</span>
+              <h3 class="text-lg font-bold text-white">図面データの管理と秘密保持</h3>
+              <span class="text-[11px] font-mono text-mutedText">Information Security Standard</span>
             </div>
           </div>
-          <p class="text-sm text-gray-300 leading-relaxed">
-            防衛、航空宇宙、半導体、医療機器分野の機密図面を安全に管理するため、外部ネットワークと物理遮断された「データ加工室用PC」でのCADデータの処理を徹底。
-            ご依頼があれば**即日のNDA（秘密保持契約）締結**に対応し、お預かりしたデータの安全を確実に保証します。
+          <p class="text-xs sm:text-[13px] text-secondaryText leading-relaxed">
+            防衛・航空宇宙・半導体・医療機器分野の機密図面を取り扱うため、外部ネットワークから物理的に分離した設計室専用PCでCADデータを処理しています。ご要望に応じて<strong class="text-white font-semibold">即日のNDA（秘密保持契約）締結</strong>にも対応いたします。
           </p>
         </div>
-        
-        <div class="w-full md:w-auto space-y-2 flex-shrink-0">
-          <div class="text-xs text-gray-300 leading-relaxed bg-steel/40 p-4 rounded border border-borderMetal/30 font-mono">
-            ・データ送受信: 暗号化SSL通信<br>
-            ・情報漏洩対策: USBポート物理封鎖PCにて管理<br>
-            ・図面廃棄フロー: 納品検収後、社内サーバーから削除(指定可能)
-          </div>
+
+        <div class="w-full md:w-auto flex-shrink-0 bg-steel p-4 sm:p-5 rounded-md border border-borderMetal">
+          <ul class="space-y-2.5 text-xs font-mono text-secondaryText">
+            <li class="flex items-start gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-titanium mt-0.5 flex-shrink-0"></i>
+              <span>データ送受信：暗号化SSL通信</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-titanium mt-0.5 flex-shrink-0"></i>
+              <span>漏洩対策：USBポート物理封鎖PCで管理</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-titanium mt-0.5 flex-shrink-0"></i>
+              <span>廃棄対応：検収後のデータ完全削除（指定可）</span>
+            </li>
+          </ul>
         </div>
       </div>
 
     </div>
   </section>
 
-  <!-- Bento Grid: Equipment & Inspection (設備と品質管理) Section -->
-  <section class="py-24 bg-[#0A0D14] border-y border-borderMetal scroll-mt-20" id="equipment">
+  <!-- 02. Equipment & Inspection (設備と品質管理) Section -->
+  <section class="py-24 lg:py-28 bg-band border-y border-borderMetal scroll-mt-20" id="equipment">
     <div class="max-w-7xl mx-auto px-6">
-      <div class="text-center max-w-3xl mx-auto mb-16">
-        <span class="text-xs uppercase font-mono tracking-widest text-laser font-bold">Equipment & Inspection</span>
-        <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2">最新鋭の加工設備 ＆ 品質検査スペック</h2>
-        <p class="text-sm text-mutedText mt-4">当社の精密加工を支えるマシニング・NC旋盤のメーカー型番と、精度を証明する三次元測定機のスペックを公開します。</p>
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 mb-12 border-b border-borderMetal">
+        <div>
+          <span class="text-xs font-mono tracking-[0.18em] text-titanium uppercase font-semibold">02 / Equipment &amp; Inspection</span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white mt-2">主要加工設備・品質検査体制</h2>
+        </div>
+        <p class="text-sm text-secondaryText max-w-xl leading-relaxed">
+          マシニングセンタ・NC旋盤の保有台数と仕様、そして加工精度を数値で裏付ける恒温室の三次元測定機を公開しています。
+        </p>
       </div>
 
-      <!-- Bento Grid for Equipment -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
         <!-- Equipment 1: 立形マシニングセンタ (Span 2 Cols) -->
-        <div class="md:col-span-2 bg-card border border-borderMetal rounded-2xl overflow-hidden hover:border-laser/50 transition-all duration-300 group">
-          <div class="h-64 relative overflow-hidden">
-            <img src="images/factory_workshop.webp" alt="マシニングセンタ加工風景" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-            <div class="absolute inset-0 bg-gradient-to-t from-card via-transparent to-transparent"></div>
-            <div class="absolute bottom-4 left-6">
-              <span class="px-2 py-0.5 bg-laser text-white font-mono text-[10px] rounded uppercase font-bold">CNC Milling Machine</span>
-              <h3 class="text-2xl font-black text-white mt-1">精密立形マシニングセンタ (ファナック製など)</h3>
+        <div class="lg:col-span-2 machined-card rounded-lg overflow-hidden group">
+          <div class="h-60 sm:h-64 relative overflow-hidden border-b border-borderMetal">
+            <img src="images/factory_workshop.webp" alt="立形マシニングセンタ加工風景" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#141e2c] via-[#141e2c]/35 to-transparent"></div>
+            <div class="absolute bottom-4 left-6 right-6">
+              <span class="px-2 py-0.5 bg-steel/90 border border-borderStrong text-titanium font-mono text-[10px] rounded uppercase font-semibold">CNC Milling</span>
+              <h3 class="text-xl sm:text-2xl font-bold text-white mt-1.5">精密立形マシニングセンタ（ファナック製など）</h3>
             </div>
           </div>
           <div class="p-6">
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center border-b border-borderMetal/50 pb-4 mb-4 font-mono">
-              <div class="border-r border-borderMetal/50 last:border-r-0">
-                <span class="text-[9px] uppercase text-mutedText block">保有台数</span>
-                <span class="text-lg font-bold text-white">3台</span>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-px bg-borderMetal border border-borderMetal rounded-md overflow-hidden mb-5 font-mono">
+              <div class="bg-steel p-3.5 text-center">
+                <span class="text-[10px] text-mutedText block">保有台数</span>
+                <span class="text-base font-bold text-white mt-0.5 block">3台</span>
               </div>
-              <div class="border-r border-borderMetal/50 last:border-r-0">
-                <span class="text-[9px] uppercase text-mutedText block">最大主軸回転数</span>
-                <span class="text-lg font-bold text-white">12,000 rpm</span>
+              <div class="bg-steel p-3.5 text-center">
+                <span class="text-[10px] text-mutedText block">最大主軸回転数</span>
+                <span class="text-base font-bold text-white mt-0.5 block">12,000 rpm</span>
               </div>
-              <div class="border-r border-borderMetal/50 last:border-r-0">
-                <span class="text-[9px] uppercase text-mutedText block">X/Y/Z軸移動量</span>
-                <span class="text-xs font-bold text-white">1,050×530×510 mm</span>
+              <div class="bg-steel p-3.5 text-center">
+                <span class="text-[10px] text-mutedText block">X / Y / Z 移動量</span>
+                <span class="text-xs font-bold text-white mt-1.5 block">1,050×530×510 mm</span>
               </div>
-              <div>
-                <span class="text-[9px] uppercase text-mutedText block">最小指令単位</span>
-                <span class="text-lg font-bold text-laser">0.001 mm</span>
+              <div class="bg-steel p-3.5 text-center">
+                <span class="text-[10px] text-mutedText block">最小指令単位</span>
+                <span class="text-base font-bold text-steelBlue mt-0.5 block">0.001 mm</span>
               </div>
             </div>
-            <div class="text-xs text-mutedText leading-relaxed space-y-2">
-              <p>
-                <strong>● 主要スペックとメーカー情報:</strong><br>
-                ファナック製ロボドリル等を主軸とした3台体制。高速高能率切削加工に対応し、3次元CAD/CAMデータをダイレクトに読み込んで高難度のアルミ切削、チタンブロックの削り出しを高い熱制御技術のもとで行います。
-              </p>
-            </div>
+            <p class="text-xs sm:text-[13px] text-secondaryText leading-relaxed">
+              ファナック製ロボドリルを中心とした3台体制で稼働しています。3次元CAD/CAMデータを直接読み込み、薄肉アルミの高速切削からチタンブロックの削り出しまで、加工熱と剛性バランスを見極めながら安定加工を行います。
+            </p>
           </div>
         </div>
 
         <!-- Equipment 2: 三次元測定機 (Span 1 Col) -->
-        <div class="bg-card border border-borderMetal rounded-2xl overflow-hidden hover:border-laser/50 transition-all duration-300 group flex flex-col justify-between">
+        <div class="machined-card rounded-lg overflow-hidden group flex flex-col justify-between">
           <div>
-            <div class="h-48 relative overflow-hidden border-b border-borderMetal/50">
+            <div class="h-48 relative overflow-hidden border-b border-borderMetal">
               <img src="images/inspection_cmm.webp" alt="ミツトヨ製 CNC三次元測定機" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <div class="absolute bottom-4 left-6">
-                <span class="px-2 py-0.5 bg-laser text-white font-mono text-[10px] rounded uppercase font-bold">Inspection Spec</span>
-                <h3 class="text-lg font-bold text-white mt-1">ミツトヨ製 CNC三次元測定機</h3>
+              <div class="absolute inset-0 bg-gradient-to-t from-[#141e2c] via-[#141e2c]/45 to-transparent"></div>
+              <div class="absolute bottom-4 left-5 right-5">
+                <span class="px-2 py-0.5 bg-steel/90 border border-borderStrong text-titanium font-mono text-[10px] rounded uppercase font-semibold">Inspection</span>
+                <h3 class="text-lg font-bold text-white mt-1.5">ミツトヨ製 CNC三次元測定機</h3>
               </div>
             </div>
             <div class="p-6">
-              <div class="flex justify-between items-center border-b border-borderMetal/50 pb-2 mb-3">
-                <span class="text-xs text-mutedText">測定範囲 (X/Y/Z)</span>
-                <span class="text-xs font-mono font-bold text-white">500 × 700 × 400 mm</span>
-              </div>
-              <div class="flex justify-between items-center border-b border-borderMetal/50 pb-2 mb-3">
-                <span class="text-xs text-mutedText">空間測定精度</span>
-                <span class="text-xs font-mono font-bold text-laser">MPEe: (1.7+3L/1000) μm</span>
-              </div>
-              <p class="text-xs text-mutedText leading-relaxed">
-                測定値の温度誤差を防ぐため、室温が常時20℃に管理された専用の品質検査室（恒温室）に設置。
-                平面度、同軸度、円筒度、直角度などの幾何公差を保証し、検査成績書（校正証明書対応）を発行します。
+              <dl class="space-y-2.5 text-xs border-b border-borderMetal pb-4 mb-4">
+                <div class="flex justify-between items-center gap-2">
+                  <dt class="text-mutedText">測定範囲 (X/Y/Z)</dt>
+                  <dd class="font-mono font-semibold text-white">500 × 700 × 400 mm</dd>
+                </div>
+                <div class="flex justify-between items-center gap-2">
+                  <dt class="text-mutedText">空間測定精度</dt>
+                  <dd class="font-mono font-semibold text-steelBlue">MPEe: (1.7+3L/1000) μm</dd>
+                </div>
+              </dl>
+              <p class="text-xs sm:text-[13px] text-secondaryText leading-relaxed">
+                温度による測定誤差を防ぐため、常時20℃に保った専用の恒温室に設置しています。平面度・同軸度・円筒度・直角度を数値で検証し、検査成績書（校正証明書対応）を発行します。
               </p>
             </div>
           </div>
-          <div class="p-6 pt-0">
-            <div class="bg-laser/10 border border-laser/20 p-3 rounded text-[11px] text-white flex items-center gap-2">
-              <i data-lucide="shield-check" class="w-4 h-4 text-laser flex-shrink-0"></i>
-              <span>検査成績書・測定データ標準添付対応</span>
+          <div class="px-6 pb-6">
+            <div class="bg-steel border border-borderMetal px-3.5 py-2.5 rounded-md text-xs text-mainText flex items-center gap-2">
+              <i data-lucide="shield-check" class="w-4 h-4 text-titanium flex-shrink-0"></i>
+              <span>検査成績書・測定データ添付対応</span>
             </div>
           </div>
         </div>
 
         <!-- Equipment 3: NC旋盤・複合加工機 (Span 1 Col) -->
-        <div class="bg-card border border-borderMetal rounded-2xl overflow-hidden hover:border-laser/50 transition-all duration-300 group flex flex-col justify-between">
+        <div class="machined-card rounded-lg overflow-hidden group flex flex-col justify-between">
           <div>
-            <div class="h-48 relative overflow-hidden border-b border-borderMetal/50">
+            <div class="h-48 relative overflow-hidden border-b border-borderMetal">
               <img src="images/cnc_lathe.webp" alt="オークマ製 NC旋盤・複合加工機" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <div class="absolute bottom-4 left-6">
-                <span class="px-2 py-0.5 bg-blue-500/20 text-blue-400 border border-blue-500/30 font-mono text-[10px] rounded uppercase font-bold">Turning Spec</span>
-                <h3 class="text-lg font-bold text-white mt-1">オークマ製 NC旋盤・複合加工機</h3>
+              <div class="absolute inset-0 bg-gradient-to-t from-[#141e2c] via-[#141e2c]/45 to-transparent"></div>
+              <div class="absolute bottom-4 left-5 right-5">
+                <span class="px-2 py-0.5 bg-steel/90 border border-borderStrong text-titanium font-mono text-[10px] rounded uppercase font-semibold">Turning</span>
+                <h3 class="text-lg font-bold text-white mt-1.5">オークマ製 NC旋盤・複合加工機</h3>
               </div>
             </div>
             <div class="p-6">
-              <div class="flex justify-between items-center border-b border-borderMetal/50 pb-2 mb-3">
-                <span class="text-xs text-mutedText">最大加工径 / 長さ</span>
-                <span class="text-xs font-mono font-bold text-white">φ350mm / 500mm</span>
-              </div>
-              <div class="flex justify-between items-center border-b border-borderMetal/50 pb-2 mb-3">
-                <span class="text-xs text-mutedText">旋削・複合保有台数</span>
-                <span class="text-xs font-mono font-bold text-white">3台 (複合1台 / NC2台)</span>
-              </div>
-              <p class="text-xs text-mutedText leading-relaxed">
-                オークマ製高剛性NC旋盤を採用。ミーリング複合加工機（1台）により、外径旋削と軸方向・側面からのドリル・タップ穴加工をワンチャックで完了させ、チャック掛け替え時の同軸度ズレを完全に防ぎます。
+              <dl class="space-y-2.5 text-xs border-b border-borderMetal pb-4 mb-4">
+                <div class="flex justify-between items-center gap-2">
+                  <dt class="text-mutedText">最大加工径 / 長さ</dt>
+                  <dd class="font-mono font-semibold text-white">φ350mm / 500mm</dd>
+                </div>
+                <div class="flex justify-between items-center gap-2">
+                  <dt class="text-mutedText">保有台数</dt>
+                  <dd class="font-mono font-semibold text-white">3台（複合1 / NC2）</dd>
+                </div>
+              </dl>
+              <p class="text-xs sm:text-[13px] text-secondaryText leading-relaxed">
+                高剛性なオークマ製NC旋盤を採用。ミーリング複合加工機により、外径旋削から軸方向・側面の穴あけ・タップまでをワンチャックで完結させ、掴み替えによる同軸度のズレを防ぎます。
               </p>
             </div>
           </div>
-          <div class="p-6 pt-0 text-[10px] text-mutedText font-mono">
-            棒材仕様: チャックサイズ 8インチ / 主軸貫通孔径 φ80mm
+          <div class="px-6 pb-6 text-[11px] text-mutedText font-mono">
+            棒材仕様：8インチチャック / 主軸貫通孔径 φ80mm
           </div>
         </div>
 
         <!-- Equipment 4: 主要機械設備スペック一覧 (Span 2 Cols) -->
-        <div class="md:col-span-2 bg-card border border-borderMetal rounded-2xl p-6 hover:border-laser/50 transition-all duration-300 flex flex-col justify-between">
+        <div class="lg:col-span-2 machined-card rounded-lg p-6 sm:p-8 flex flex-col justify-between">
           <div>
-            <h3 class="text-lg font-bold text-white mb-4">機械設備詳細スペック表</h3>
-            
-            <div class="overflow-x-auto text-[11px] font-mono">
-              <table class="w-full text-left border-collapse">
+            <div class="flex items-center justify-between mb-5">
+              <div>
+                <h3 class="text-lg font-bold text-white">保有設備一覧</h3>
+                <span class="text-[11px] font-mono text-mutedText">Machine Inventory</span>
+              </div>
+              <span class="text-xs font-mono text-titanium">計 10台</span>
+            </div>
+
+            <div class="overflow-x-auto -mx-2 px-2">
+              <table class="spec-table text-left text-xs">
                 <thead>
-                  <tr class="border-b border-borderMetal text-mutedText pb-2">
-                    <th class="py-2">設備名</th>
-                    <th class="py-2">メーカー / 型番</th>
-                    <th class="py-2">仕様・加工範囲 (X/Y/Z)</th>
-                    <th class="py-2 text-right">台数</th>
+                  <tr>
+                    <th class="py-2.5 px-3">設備名</th>
+                    <th class="py-2.5 px-3">メーカー / 型式</th>
+                    <th class="py-2.5 px-3">仕様・加工範囲</th>
+                    <th class="py-2.5 px-3 text-right">台数</th>
                   </tr>
                 </thead>
-                <tbody class="divide-y divide-borderMetal/30 text-mutedText">
+                <tbody class="text-secondaryText">
                   <tr>
-                    <td class="py-2.5 font-bold text-white">立形マシニングセンタ</td>
-                    <td class="py-2.5">ファナック製 / ロボドリル等</td>
-                    <td class="py-2.5">X: 700 / Y: 400 / Z: 330 mm (主軸12,000rpm)</td>
-                    <td class="py-2.5 text-right font-bold text-white">3台</td>
+                    <td class="py-3 px-3 font-semibold text-white whitespace-nowrap">立形マシニングセンタ</td>
+                    <td class="py-3 px-3 whitespace-nowrap">ファナック製 / ロボドリル等</td>
+                    <td class="py-3 px-3 font-mono text-[11px]">X:700 / Y:400 / Z:330 mm（主軸 12,000rpm）</td>
+                    <td class="py-3 px-3 text-right font-mono font-semibold text-white whitespace-nowrap">3台</td>
                   </tr>
                   <tr>
-                    <td class="py-2.5 font-bold text-white">NC旋盤</td>
-                    <td class="py-2.5">オークマ製 / LBシリーズ等</td>
-                    <td class="py-2.5">最大加工径 φ350mm × 最大長さ 500mm</td>
-                    <td class="py-2.5 text-right font-bold text-white">2台</td>
+                    <td class="py-3 px-3 font-semibold text-white whitespace-nowrap">NC旋盤</td>
+                    <td class="py-3 px-3 whitespace-nowrap">オークマ製 / LBシリーズ等</td>
+                    <td class="py-3 px-3 font-mono text-[11px]">最大加工径 φ350mm × 最大長さ 500mm</td>
+                    <td class="py-3 px-3 text-right font-mono font-semibold text-white whitespace-nowrap">2台</td>
                   </tr>
                   <tr>
-                    <td class="py-2.5 font-bold text-white">複合加工機 (ミーリング対応)</td>
-                    <td class="py-2.5">オークマ製 / 複合ターニングセンタ</td>
-                    <td class="py-2.5">対向2主軸・C軸制御（ワンチャック複合加工）</td>
-                    <td class="py-2.5 text-right font-bold text-white">1台</td>
+                    <td class="py-3 px-3 font-semibold text-white whitespace-nowrap">複合加工機（ミーリング対応）</td>
+                    <td class="py-3 px-3 whitespace-nowrap">オークマ製 / 複合ターニングセンタ</td>
+                    <td class="py-3 px-3">対向2主軸・C軸制御（ワンチャック複合加工）</td>
+                    <td class="py-3 px-3 text-right font-mono font-semibold text-white whitespace-nowrap">1台</td>
                   </tr>
                   <tr>
-                    <td class="py-2.5 font-bold text-white">汎用フライス盤</td>
-                    <td class="py-2.5">静岡鐵工所製等</td>
-                    <td class="py-2.5">職人手動追加工・特急用荒取り・専用冶具製作</td>
-                    <td class="py-2.5 text-right font-bold text-white">2台</td>
+                    <td class="py-3 px-3 font-semibold text-white whitespace-nowrap">汎用フライス盤</td>
+                    <td class="py-3 px-3 whitespace-nowrap">静岡鐵工所製等</td>
+                    <td class="py-3 px-3">手動追加工・特急荒取り・専用治具製作</td>
+                    <td class="py-3 px-3 text-right font-mono font-semibold text-white whitespace-nowrap">2台</td>
                   </tr>
                   <tr>
-                    <td class="py-2.5 font-bold text-white">汎用旋盤</td>
-                    <td class="py-2.5">滝澤鉄工所製等</td>
-                    <td class="py-2.5">試作の超短納期ブッシュ削り出し・小径シャフト用</td>
-                    <td class="py-2.5 text-right font-bold text-white">1台</td>
+                    <td class="py-3 px-3 font-semibold text-white whitespace-nowrap">汎用旋盤</td>
+                    <td class="py-3 px-3 whitespace-nowrap">滝澤鉄工所製等</td>
+                    <td class="py-3 px-3">短納期試作ブッシュ・小径シャフト削り出し</td>
+                    <td class="py-3 px-3 text-right font-mono font-semibold text-white whitespace-nowrap">1台</td>
                   </tr>
                   <tr>
-                    <td class="py-2.5 font-bold text-white">CNC三次元測定機</td>
-                    <td class="py-2.5">ミツトヨ製 / CRYSTA-Apex</td>
-                    <td class="py-2.5">X: 500 / Y: 700 / Z: 400 mm (20℃恒温管理室)</td>
-                    <td class="py-2.5 text-right font-bold text-laser">1台</td>
+                    <td class="py-3 px-3 font-semibold text-white whitespace-nowrap">CNC三次元測定機</td>
+                    <td class="py-3 px-3 whitespace-nowrap">ミツトヨ製 / CRYSTA-Apex</td>
+                    <td class="py-3 px-3 font-mono text-[11px]">X:500 / Y:700 / Z:400 mm（20℃恒温室）</td>
+                    <td class="py-3 px-3 text-right font-mono font-semibold text-steelBlue whitespace-nowrap">1台</td>
                   </tr>
                 </tbody>
               </table>
             </div>
           </div>
-          
-          <div class="mt-4 pt-4 border-t border-borderMetal/50 text-[10px] text-mutedText leading-relaxed">
-            ※工場内にはその他、ハイトゲージ、外側マイクロメータ（ミツトヨ製、各種サイズ完備）、シリンダゲージ、ネジゲージ、硬度測定機を備えており、出荷前寸法検査体制を徹底しています。
-          </div>
+
+          <p class="mt-5 pt-4 border-t border-borderMetal text-xs text-mutedText leading-relaxed">
+            ※その他、ハイトゲージ、外側マイクロメータ（ミツトヨ製各種）、シリンダゲージ、ねじゲージ、硬度測定機を常備し、出荷前検査を実施しています。
+          </p>
         </div>
 
       </div>
     </div>
   </section>
 
-  <!-- Technical Case Studies (加工解決実績) Section -->
-  <section class="py-24 max-w-7xl mx-auto px-6 scroll-mt-20" id="portfolio">
-    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+  <!-- 03. Technical Case Studies (加工実績) Section -->
+  <section class="py-24 lg:py-28 max-w-7xl mx-auto px-6 scroll-mt-20" id="portfolio">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 mb-10 border-b border-borderMetal">
       <div class="max-w-2xl">
-        <span class="text-xs uppercase font-mono tracking-widest text-laser font-bold">Case Studies</span>
-        <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2">公差限界への挑戦：加工解決実績</h2>
-        <p class="text-sm text-mutedText mt-4">単なる加工部品の製品写真ではなく、「どのような困難な図面課題を、いかに克服したか」の技術ソリューション事例です。</p>
+        <span class="text-xs font-mono tracking-[0.18em] text-titanium uppercase font-semibold">03 / Case Studies</span>
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white mt-2">加工実績・技術課題の解決事例</h2>
+        <p class="text-sm text-secondaryText mt-3 leading-relaxed">
+          薄肉歪みや微細バリ、難削材の熱変位など、図面上の課題をどのような工程・治具設計でクリアしたかをまとめています。
+        </p>
       </div>
 
       <!-- Filter Controls -->
-      <div class="flex flex-wrap gap-2 text-xs font-mono">
-        <button class="filter-btn active px-4 py-2 rounded bg-laser text-white font-bold border border-laser transition-all" data-filter="all">すべて</button>
-        <button class="filter-btn px-4 py-2 rounded bg-card hover:bg-steel text-mutedText border border-borderMetal transition-all" data-filter="car">自動車（薄肉・アルミ）</button>
-        <button class="filter-btn px-4 py-2 rounded bg-card hover:bg-steel text-mutedText border border-borderMetal transition-all" data-filter="medical">医療（微細・SUS）</button>
-        <button class="filter-btn px-4 py-2 rounded bg-card hover:bg-steel text-mutedText border border-borderMetal transition-all" data-filter="aero">宇宙・研究開発（チタン）</button>
+      <div class="flex flex-wrap gap-2 text-xs font-medium" role="group" aria-label="加工実績の業種フィルタ">
+        <button type="button" class="filter-btn active px-3.5 py-2 rounded-md" data-filter="all" aria-pressed="true">すべて</button>
+        <button type="button" class="filter-btn px-3.5 py-2 rounded-md" data-filter="car" aria-pressed="false">自動車（薄肉・アルミ）</button>
+        <button type="button" class="filter-btn px-3.5 py-2 rounded-md" data-filter="medical" aria-pressed="false">医療（微細・SUS）</button>
+        <button type="button" class="filter-btn px-3.5 py-2 rounded-md" data-filter="aero" aria-pressed="false">宇宙・研究開発（チタン）</button>
       </div>
     </div>
 
     <!-- Case Studies Grid -->
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="portfolio-grid">
-      
+
       <!-- Project 1 -->
-      <div class="portfolio-card bg-card border border-borderMetal rounded-2xl overflow-hidden hover:border-laser/50 transition-all duration-300 flex flex-col justify-between group" data-category="car">
+      <article class="portfolio-card machined-card rounded-lg overflow-hidden flex flex-col justify-between group" data-category="car">
         <div>
-          <!-- Spec overlay -->
-          <div class="h-48 relative overflow-hidden border-b border-borderMetal/50">
+          <div class="h-52 relative overflow-hidden border-b border-borderMetal">
             <img src="images/case_car.webp" alt="新型試作車用エンジンマウント部品" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-            <div class="absolute inset-0 bg-gradient-to-t from-card via-transparent to-transparent opacity-80"></div>
-            <div class="absolute inset-0 flex items-center justify-center p-4">
-              <div class="text-center relative z-10">
-                <span class="text-2xl font-mono font-black text-white">ALUMINUM A5052</span>
-                <span class="block text-[11px] font-mono text-laser mt-1 font-bold">公差: ±0.015mm | 肉厚0.5mm薄肉</span>
-              </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#141e2c] via-[#141e2c]/25 to-transparent"></div>
+            <span class="absolute top-3.5 left-3.5 bg-steel/90 border border-borderStrong text-[11px] font-medium text-secondaryText px-2.5 py-0.5 rounded">自動車試作</span>
+            <div class="absolute bottom-3.5 left-4 right-4 flex items-end justify-between gap-2">
+              <span class="text-sm font-mono font-bold text-white tracking-wide">ALUMINUM A5052</span>
+              <span class="text-[11px] font-mono text-titanium font-medium">肉厚 0.5mm</span>
             </div>
-            <span class="absolute top-4 left-4 bg-blue-500/10 border border-blue-500/30 text-[10px] font-mono text-blue-400 px-2 py-0.5 rounded z-10">自動車試作</span>
           </div>
 
           <div class="p-6">
-            <h3 class="text-lg font-bold text-white group-hover:text-laser transition-colors">新型試作車用エンジンマウント部品</h3>
-            <p class="text-xs text-mutedText mt-3 leading-relaxed">
-              大手メーカーの新型EV試作用パーツ。強度を保ちつつ限界まで軽量化するため、肉厚0.5mmという極小幅の薄肉削り出しが必要となりました。
+            <h3 class="text-base font-bold text-white leading-snug">新型試作車用エンジンマウント部品</h3>
+            <p class="text-xs text-secondaryText mt-2.5 leading-relaxed">
+              新型EV試作車向けの軽量マウント部品。強度を保ちながら重量を削るため、肉厚0.5mmの薄肉削り出しが求められました。
             </p>
 
-            <!-- Specs Table inside Card -->
-            <div class="mt-4 bg-steel/40 border border-borderMetal/30 rounded-lg p-3 font-mono text-[10px] space-y-1 text-mutedText">
-              <div class="flex justify-between"><span class="font-bold text-white">● ワークサイズ:</span><span>150 × 120 × 65 mm</span></div>
-              <div class="flex justify-between"><span class="font-bold text-white">● 使用設備:</span><span>立形マシニングセンタ</span></div>
-              <div class="flex justify-between"><span class="font-bold text-white">● 数量 / 納期:</span><span>3個 / 5営業日</span></div>
-              <div class="flex justify-between"><span class="font-bold text-white">● 同軸度 / 精度:</span><span>一般 ±0.015mm / 位置度 0.02</span></div>
-            </div>
+            <dl class="mt-4 bg-steel border border-borderMetal rounded-md p-3.5 font-mono text-[11px] space-y-1.5 text-secondaryText">
+              <div class="flex justify-between gap-2"><dt class="text-mutedText">ワークサイズ</dt><dd class="text-mainText">150 × 120 × 65 mm</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-mutedText">使用設備</dt><dd class="text-mainText">立形マシニングセンタ</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-mutedText">数量 / 納期</dt><dd class="text-mainText">3個 / 5営業日</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-mutedText">要求精度</dt><dd class="text-mainText">±0.015mm / 位置度 0.02</dd></div>
+            </dl>
 
-            <!-- Before/After Story -->
-            <div class="mt-4 pt-4 border-t border-borderMetal/30 space-y-2 text-xs">
-              <div class="flex gap-2">
-                <span class="font-bold text-orangeAccent flex-shrink-0">【課題】</span>
-                <span class="text-mutedText">切削時の熱変位とクランプの圧力による、薄肉部の歪み・ビビリの発生。</span>
+            <div class="mt-4 pt-4 border-t border-borderMetal space-y-2.5 text-xs leading-relaxed">
+              <div>
+                <span class="font-mono font-semibold text-vermilion mr-1.5">課題</span>
+                <span class="text-secondaryText">切削熱とクランプ圧により、薄肉部に歪みやビビリが発生しやすい。</span>
               </div>
-              <div class="flex gap-2">
-                <span class="font-bold text-laser flex-shrink-0">【対策】</span>
-                <span class="text-mutedText">特製の冶具を自社設計。削りしろを0.05mm単位で調整する多パス加工パスプログラムを構築。</span>
+              <div>
+                <span class="font-mono font-semibold text-steelBlue mr-1.5">対策</span>
+                <span class="text-secondaryText">専用治具を自社設計し、削りしろを0.05mm刻みで逃がす多パス加工プログラムを編成。</span>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="p-6 pt-0">
-          <div class="bg-steel/50 p-3 rounded border border-borderMetal/30 font-mono text-xs flex justify-between">
-            <span class="text-mutedText">精度実績:</span>
-            <span class="text-white font-bold">±0.012mm（目標クリア）</span>
+        <div class="px-6 pb-6">
+          <div class="bg-steel px-3.5 py-2.5 rounded-md border border-borderMetal font-mono text-xs flex justify-between items-center">
+            <span class="text-mutedText">精度実績</span>
+            <span class="text-titanium font-semibold">±0.012mm（基準クリア）</span>
           </div>
         </div>
-      </div>
+      </article>
 
       <!-- Project 2 -->
-      <div class="portfolio-card bg-card border border-borderMetal rounded-2xl overflow-hidden hover:border-laser/50 transition-all duration-300 flex flex-col justify-between group" data-category="medical">
+      <article class="portfolio-card machined-card rounded-lg overflow-hidden flex flex-col justify-between group" data-category="medical">
         <div>
-          <!-- Spec overlay -->
-          <div class="h-48 relative overflow-hidden border-b border-borderMetal/50">
+          <div class="h-52 relative overflow-hidden border-b border-borderMetal">
             <img src="images/case_medical.webp" alt="血液検査装置向け極小ステンレスピン" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-            <div class="absolute inset-0 bg-gradient-to-t from-card via-transparent to-transparent opacity-80"></div>
-            <div class="absolute inset-0 flex items-center justify-center p-4">
-              <div class="text-center relative z-10">
-                <span class="text-2xl font-mono font-black text-white">STAINLESS SUS304</span>
-                <span class="block text-[11px] font-mono text-laser mt-1 font-bold">公差: ±0.008mm | バリ完全除去</span>
-              </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#141e2c] via-[#141e2c]/25 to-transparent"></div>
+            <span class="absolute top-3.5 left-3.5 bg-steel/90 border border-borderStrong text-[11px] font-medium text-secondaryText px-2.5 py-0.5 rounded">医療検査装置</span>
+            <div class="absolute bottom-3.5 left-4 right-4 flex items-end justify-between gap-2">
+              <span class="text-sm font-mono font-bold text-white tracking-wide">STAINLESS SUS304</span>
+              <span class="text-[11px] font-mono text-titanium font-medium">公差 ±0.008mm</span>
             </div>
-            <span class="absolute top-4 left-4 bg-blue-500/10 border border-blue-500/30 text-[10px] font-mono text-blue-400 px-2 py-0.5 rounded z-10">医療検査装置</span>
           </div>
 
           <div class="p-6">
-            <h3 class="text-lg font-bold text-white group-hover:text-laser transition-colors">血液検査装置向け極小ステンレスピン</h3>
-            <p class="text-xs text-mutedText mt-3 leading-relaxed">
-              超微細な検査液を吸い上げるための高精度SUS304製ピン。傷やミクロン単位の微細バリが一切許されないクリーンな機構パーツです。
+            <h3 class="text-base font-bold text-white leading-snug">血液検査装置向け極小ステンレスピン</h3>
+            <p class="text-xs text-secondaryText mt-2.5 leading-relaxed">
+              微量の検査液を吸引する高精度SUS304製ピン。表面の傷やミクロン単位の微細バリが許されない清浄部品です。
             </p>
 
-            <!-- Specs Table inside Card -->
-            <div class="mt-4 bg-steel/40 border border-borderMetal/30 rounded-lg p-3 font-mono text-[10px] space-y-1 text-mutedText">
-              <div class="flex justify-between"><span class="font-bold text-white">● ワークサイズ:</span><span>φ1.5mm × 長さ 12mm</span></div>
-              <div class="flex justify-between"><span class="font-bold text-white">● 使用設備:</span><span>NC複合旋盤 ＋ 特殊鏡面バフ</span></div>
-              <div class="flex justify-between"><span class="font-bold text-white">● 数量 / 納期:</span><span>100個 / 7営業日</span></div>
-              <div class="flex justify-between"><span class="font-bold text-white">● 外径精度:</span><span>±0.005mm / 真円度 0.003mm</span></div>
-            </div>
+            <dl class="mt-4 bg-steel border border-borderMetal rounded-md p-3.5 font-mono text-[11px] space-y-1.5 text-secondaryText">
+              <div class="flex justify-between gap-2"><dt class="text-mutedText">ワークサイズ</dt><dd class="text-mainText">φ1.5 × 長さ 12 mm</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-mutedText">使用設備</dt><dd class="text-mainText">NC複合旋盤 ＋ 鏡面バフ</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-mutedText">数量 / 納期</dt><dd class="text-mainText">100個 / 7営業日</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-mutedText">外径精度</dt><dd class="text-mainText">±0.005mm / 真円度 0.003</dd></div>
+            </dl>
 
-            <!-- Before/After Story -->
-            <div class="mt-4 pt-4 border-t border-borderMetal/30 space-y-2 text-xs">
-              <div class="flex gap-2">
-                <span class="font-bold text-orangeAccent flex-shrink-0">【課題】</span>
-                <span class="text-mutedText">SUS304加工時の粘りによる刃具の摩耗、微細バリの残留による不良品率の上昇。</span>
+            <div class="mt-4 pt-4 border-t border-borderMetal space-y-2.5 text-xs leading-relaxed">
+              <div>
+                <span class="font-mono font-semibold text-vermilion mr-1.5">課題</span>
+                <span class="text-secondaryText">SUS304特有の粘りによる刃具摩耗と、端面への微細バリ残留。</span>
               </div>
-              <div class="flex gap-2">
-                <span class="font-bold text-laser flex-shrink-0">【対策】</span>
-                <span class="text-mutedText">NC複合旋盤にて特注の超硬コーティング工具を採用。切削油圧の調整と鏡面特殊バフ研磨工程を統合。</span>
+              <div>
+                <span class="font-mono font-semibold text-steelBlue mr-1.5">対策</span>
+                <span class="text-secondaryText">特注の超硬コーティング工具を選定し、切削油圧の最適化と特殊鏡面バフ仕上げを一貫実施。</span>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="p-6 pt-0">
-          <div class="bg-steel/50 p-3 rounded border border-borderMetal/30 font-mono text-xs flex justify-between">
-            <span class="text-mutedText">精度実績:</span>
-            <span class="text-white font-bold">±0.005mm（幾何公差保証）</span>
+        <div class="px-6 pb-6">
+          <div class="bg-steel px-3.5 py-2.5 rounded-md border border-borderMetal font-mono text-xs flex justify-between items-center">
+            <span class="text-mutedText">精度実績</span>
+            <span class="text-titanium font-semibold">±0.005mm（幾何公差保証）</span>
           </div>
         </div>
-      </div>
+      </article>
 
       <!-- Project 3 -->
-      <div class="portfolio-card bg-card border border-borderMetal rounded-2xl overflow-hidden hover:border-laser/50 transition-all duration-300 flex flex-col justify-between group" data-category="aero">
+      <article class="portfolio-card machined-card rounded-lg overflow-hidden flex flex-col justify-between group" data-category="aero">
         <div>
-          <!-- Spec overlay -->
-          <div class="h-48 relative overflow-hidden border-b border-borderMetal/50">
+          <div class="h-52 relative overflow-hidden border-b border-borderMetal">
             <img src="images/case_aero.webp" alt="観測ロケット用各種マウント金具" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-            <div class="absolute inset-0 bg-gradient-to-t from-card via-transparent to-transparent opacity-80"></div>
-            <div class="absolute inset-0 flex items-center justify-center p-4">
-              <div class="text-center relative z-10">
-                <span class="text-2xl font-mono font-black text-white">64 TITANIUM</span>
-                <span class="block text-[11px] font-mono text-laser mt-1 font-bold">公差: ±0.020mm | 難削材加工</span>
-              </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#141e2c] via-[#141e2c]/25 to-transparent"></div>
+            <span class="absolute top-3.5 left-3.5 bg-steel/90 border border-borderStrong text-[11px] font-medium text-secondaryText px-2.5 py-0.5 rounded">宇宙・研究開発</span>
+            <div class="absolute bottom-3.5 left-4 right-4 flex items-end justify-between gap-2">
+              <span class="text-sm font-mono font-bold text-white tracking-wide">64 TITANIUM</span>
+              <span class="text-[11px] font-mono text-titanium font-medium">公差 ±0.020mm</span>
             </div>
-            <span class="absolute top-4 left-4 bg-blue-500/10 border border-blue-500/30 text-[10px] font-mono text-blue-400 px-2 py-0.5 rounded z-10">宇宙・研究開発</span>
           </div>
 
           <div class="p-6">
-            <h3 class="text-lg font-bold text-white group-hover:text-laser transition-colors">観測ロケット用各種マウント金具</h3>
-            <p class="text-xs text-mutedText mt-3 leading-relaxed">
-              大学宇宙研究機関の打ち上げロケット用チタン製アダプター。大気圏脱出時の激しいG・振動に耐える構造設計が求められました。
+            <h3 class="text-base font-bold text-white leading-snug">観測ロケット用各種マウント金具</h3>
+            <p class="text-xs text-secondaryText mt-2.5 leading-relaxed">
+              大学宇宙研究機関の観測ロケット向け64チタン製アダプター。打ち上げ時の高い加速度と振動に耐える構造部品です。
             </p>
 
-            <!-- Specs Table inside Card -->
-            <div class="mt-4 bg-steel/40 border border-borderMetal/30 rounded-lg p-3 font-mono text-[10px] space-y-1 text-mutedText">
-              <div class="flex justify-between"><span class="font-bold text-white">● ワークサイズ:</span><span>80 × 80 × 45 mm</span></div>
-              <div class="flex justify-between"><span class="font-bold text-white">● 使用設備:</span><span>立形マシニングセンタ</span></div>
-              <div class="flex justify-between"><span class="font-bold text-white">● 数量 / 納期:</span><span>5個 / 10営業日</span></div>
-              <div class="flex justify-between"><span class="font-bold text-white">● 幾何公差:</span><span>位置度 0.015mm / ネジ公差 6H</span></div>
-            </div>
+            <dl class="mt-4 bg-steel border border-borderMetal rounded-md p-3.5 font-mono text-[11px] space-y-1.5 text-secondaryText">
+              <div class="flex justify-between gap-2"><dt class="text-mutedText">ワークサイズ</dt><dd class="text-mainText">80 × 80 × 45 mm</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-mutedText">使用設備</dt><dd class="text-mainText">立形マシニングセンタ</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-mutedText">数量 / 納期</dt><dd class="text-mainText">5個 / 10営業日</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-mutedText">幾何公差</dt><dd class="text-mainText">位置度 0.015mm / 6H</dd></div>
+            </dl>
 
-            <!-- Before/After Story -->
-            <div class="mt-4 pt-4 border-t border-borderMetal/30 space-y-2 text-xs">
-              <div class="flex gap-2">
-                <span class="font-bold text-orangeAccent flex-shrink-0">【課題】</span>
-                <span class="text-mutedText">高強度チタン切削時の熱こもりによる刃先のチッピング（欠け）、材料収縮による変形。</span>
+            <div class="mt-4 pt-4 border-t border-borderMetal space-y-2.5 text-xs leading-relaxed">
+              <div>
+                <span class="font-mono font-semibold text-vermilion mr-1.5">課題</span>
+                <span class="text-secondaryText">熱伝導率の低い64チタン切削時の刃先チッピングと、残留応力による変形。</span>
               </div>
-              <div class="flex gap-2">
-                <span class="font-bold text-laser flex-shrink-0">【対策】</span>
-                <span class="text-mutedText">高剛性マシニングで内部冷却（スルースピンドルクーラント）を使用。荒・中・仕上げ加工を完全に別パスで制御。</span>
+              <div>
+                <span class="font-mono font-semibold text-steelBlue mr-1.5">対策</span>
+                <span class="text-secondaryText">スルースピンドルクーラントで刃先を直接冷却し、荒・中・仕上げを分離した工具経路で制御。</span>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="p-6 pt-0">
-          <div class="bg-steel/50 p-3 rounded border border-borderMetal/30 font-mono text-xs flex justify-between">
-            <span class="text-mutedText">精度実績:</span>
-            <span class="text-white font-bold">±0.015mm（高硬度チタン削出）</span>
+        <div class="px-6 pb-6">
+          <div class="bg-steel px-3.5 py-2.5 rounded-md border border-borderMetal font-mono text-xs flex justify-between items-center">
+            <span class="text-mutedText">精度実績</span>
+            <span class="text-titanium font-semibold">±0.015mm（64チタン削出）</span>
           </div>
         </div>
-      </div>
+      </article>
 
     </div>
   </section>
 
-  <!-- Interactive Price & Lead Time Calculator (簡易見積もり) Section -->
-  <section class="py-24 bg-[#0A0D14] border-t border-borderMetal">
+  <!-- 04. Interactive Price & Lead Time Calculator (簡易見積もり) Section -->
+  <section class="py-24 lg:py-28 bg-band border-y border-borderMetal">
     <div class="max-w-4xl mx-auto px-6">
       <div class="text-center mb-12">
-        <span class="text-xs uppercase font-mono tracking-widest text-laser font-bold">Cost & Lead-Time Estimator</span>
-        <h2 class="text-3xl font-extrabold text-white mt-2">加工概算シミュレーター</h2>
-        <p class="text-sm text-mutedText mt-4">材質、公差、数量、納期を選択し、概算価格と納期をその場で瞬時にシミュレーションできます。</p>
+        <span class="text-xs font-mono tracking-[0.18em] text-titanium uppercase font-semibold">04 / Cost &amp; Lead-Time Estimator</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-2">加工概算シミュレーター</h2>
+        <p class="text-sm text-secondaryText mt-3">材質・要求公差・数量・納期を選ぶと、おおよその加工費と納期目安をその場で確認できます。</p>
       </div>
 
-      <div class="bg-card border border-borderMetal rounded-2xl p-8 backdrop-blur-md relative overflow-hidden">
+      <div class="machined-card rounded-lg p-6 sm:p-8">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-          
+
           <!-- Inputs -->
-          <div class="space-y-6">
-            <!-- Material -->
+          <div class="space-y-5">
             <div>
-              <label class="block text-xs uppercase font-mono text-mutedText mb-2 font-bold">1. 材質を選択してください</label>
-              <select id="calc-material" class="w-full bg-steel border border-borderMetal rounded-lg p-3 text-sm text-white font-bold focus:border-laser focus:outline-none">
-                <option value="aluminum" data-factor="1.0">アルミ合金 (A5052/A7075)</option>
-                <option value="stainless" data-factor="1.4">ステンレス (SUS304/SUS316)</option>
-                <option value="steel" data-factor="1.1">一般構造用鋼 / 炭素鋼 (S45C)</option>
-                <option value="titanium" data-factor="2.2">難削チタン合金 (64チタン)</option>
-                <option value="resin" data-factor="0.8">エンジニアプラスチック (POM/PEEK)</option>
+              <label for="calc-material" class="block text-xs font-medium text-secondaryText mb-2">1. 材質</label>
+              <select id="calc-material" class="field-input font-medium">
+                <option value="aluminum" data-factor="1.0">アルミ合金（A5052 / A7075）</option>
+                <option value="stainless" data-factor="1.4">ステンレス（SUS304 / SUS316）</option>
+                <option value="steel" data-factor="1.1">一般構造用鋼 / 炭素鋼（S45C）</option>
+                <option value="titanium" data-factor="2.2">難削チタン合金（64チタン）</option>
+                <option value="resin" data-factor="0.8">エンジニアプラスチック（POM / PEEK）</option>
               </select>
             </div>
 
-            <!-- Precision -->
             <div>
-              <label class="block text-xs uppercase font-mono text-mutedText mb-2 font-bold">2. 要求公差（寸法精度）</label>
-              <select id="calc-precision" class="w-full bg-steel border border-borderMetal rounded-lg p-3 text-sm text-white font-bold focus:border-laser focus:outline-none">
-                <option value="general" data-factor="1.0">一般公差 (±0.1mm 程度)</option>
-                <option value="precise" data-factor="1.3">精密公差 (±0.01mm 〜 ±0.005mm)</option>
-                <option value="ultra" data-factor="1.8">超精密公差 (±0.001mm / μm指定)</option>
+              <label for="calc-precision" class="block text-xs font-medium text-secondaryText mb-2">2. 要求公差（寸法精度）</label>
+              <select id="calc-precision" class="field-input font-medium">
+                <option value="general" data-factor="1.0">一般公差（±0.1mm 程度）</option>
+                <option value="precise" data-factor="1.3">精密公差（±0.01mm 〜 ±0.005mm）</option>
+                <option value="ultra" data-factor="1.8">超精密公差（±0.001mm / μm指定）</option>
               </select>
             </div>
 
-            <!-- Quantity -->
             <div>
-              <label class="block text-xs uppercase font-mono text-mutedText mb-2 font-bold">3. 予定数量 (個)</label>
-              <div class="grid grid-cols-3 gap-2">
-                <button class="qty-btn active py-3 rounded-lg border border-laser bg-laser/10 text-white font-mono text-xs font-bold" data-qty="1" data-factor="1.0">試作 (1〜5個)</button>
-                <button class="qty-btn py-3 rounded-lg border border-borderMetal bg-steel text-mutedText hover:text-white font-mono text-xs font-bold" data-qty="10" data-factor="0.85">小ロット (10〜49個)</button>
-                <button class="qty-btn py-3 rounded-lg border border-borderMetal bg-steel text-mutedText hover:text-white font-mono text-xs font-bold" data-qty="100" data-factor="0.7">量産・中量 (50個〜)</option>
+              <span class="block text-xs font-medium text-secondaryText mb-2">3. 予定数量</span>
+              <div class="grid grid-cols-3 gap-2" role="group" aria-label="予定数量の選択">
+                <button type="button" class="qty-btn active py-2.5 px-2 rounded-md font-mono text-xs font-semibold" data-qty="1" data-factor="1.0" aria-pressed="true">試作 1〜5個</button>
+                <button type="button" class="qty-btn py-2.5 px-2 rounded-md font-mono text-xs font-semibold" data-qty="10" data-factor="0.85" aria-pressed="false">小ロット 10〜49個</button>
+                <button type="button" class="qty-btn py-2.5 px-2 rounded-md font-mono text-xs font-semibold" data-qty="100" data-factor="0.7" aria-pressed="false">中量 50個〜</button>
               </div>
             </div>
 
-            <!-- Delivery -->
             <div>
-              <label class="block text-xs uppercase font-mono text-mutedText mb-2 font-bold">4. ご希望の納期</label>
-              <select id="calc-delivery" class="w-full bg-steel border border-borderMetal rounded-lg p-3 text-sm text-white font-bold focus:border-laser focus:outline-none">
-                <option value="normal" data-factor="1.0">通常納期 (7〜10営業日)</option>
-                <option value="express" data-factor="1.4">特急納期 (3〜4営業日・要相談)</option>
-                <option value="flex" data-factor="0.9">ゆったり割 (2週間以上)</option>
+              <label for="calc-delivery" class="block text-xs font-medium text-secondaryText mb-2">4. ご希望納期</label>
+              <select id="calc-delivery" class="field-input font-medium">
+                <option value="normal" data-factor="1.0">通常納期（7〜10営業日）</option>
+                <option value="express" data-factor="1.4">特急納期（3〜4営業日・要相談）</option>
+                <option value="flex" data-factor="0.9">ゆったり割（2週間以上）</option>
               </select>
             </div>
           </div>
 
           <!-- Output Display -->
-          <div class="bg-steel/60 border border-borderMetal/60 rounded-xl p-6 flex flex-col justify-between items-center text-center">
-            <div class="w-full">
-              <span class="text-[10px] uppercase font-mono tracking-widest text-mutedText">Estimated Base Cost</span>
-              <!-- Ref price display -->
-              <div class="my-4">
-                <span class="text-3xl md:text-4xl font-mono font-black text-white" id="calc-result-price">¥15,000〜</span>
-                <span class="text-xs text-mutedText block mt-1">※製品形状・図面を基にした最終回答となります</span>
-              </div>
-            </div>
-            
-            <div class="w-full border-y border-borderMetal/50 py-4 my-2 text-xs">
-              <div class="flex justify-between items-center mb-2">
-                <span class="text-mutedText">目安納期:</span>
-                <span class="font-bold text-white font-mono" id="calc-result-delivery">約7〜10営業日</span>
-              </div>
-              <div class="flex justify-between items-center">
-                <span class="text-mutedText">測定成績書:</span>
-                <span class="font-bold text-laser">対応可能（オプション）</span>
+          <div class="bg-steel border border-borderMetal rounded-md p-6 flex flex-col justify-between text-center">
+            <div>
+              <span class="text-[10px] uppercase font-mono tracking-[0.18em] text-titanium">Estimated Reference Cost</span>
+              <div class="my-5">
+                <span class="text-3xl md:text-4xl font-mono font-bold text-white" id="calc-result-price">¥15,000〜</span>
+                <span class="text-[11px] text-mutedText block mt-2">※形状・加工工数に応じた正式お見積りを図面確認後にご提示します</span>
               </div>
             </div>
 
-            <div class="w-full">
-              <a href="#quote-section" class="w-full bg-orangeAccent hover:bg-orange-600 text-white font-bold py-3 rounded-lg text-xs flex items-center justify-center gap-2 transition-all shadow-md shadow-orange-500/20">
+            <div class="border-y border-borderMetal py-4 my-3 text-xs space-y-2.5">
+              <div class="flex justify-between items-center">
+                <span class="text-mutedText">目安納期</span>
+                <span class="font-semibold text-white font-mono" id="calc-result-delivery">約7〜10営業日</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-mutedText">三次元測定成績書</span>
+                <span class="font-medium text-steelBlue">対応可能（オプション）</span>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <a href="#quote-section" class="w-full bg-vermilion hover:bg-vermilionHover text-white font-semibold py-3.5 rounded-md text-xs flex items-center justify-center gap-2 transition-colors">
                 <i data-lucide="file-up" class="w-4 h-4"></i>
-                <span>このスペックで図面を見積もりに出す</span>
+                <span>この条件で図面見積もりを依頼する</span>
               </a>
             </div>
           </div>
@@ -916,67 +960,62 @@
     </div>
   </section>
 
-  <!-- Manifesto & Quality Section (代表挨拶・一級技能士・品質) -->
-  <section class="py-24 max-w-7xl mx-auto px-6 scroll-mt-20" id="manifesto">
+  <!-- 05. Manifesto & Quality Section (代表挨拶・一級技能士・品質) -->
+  <section class="py-24 lg:py-28 max-w-7xl mx-auto px-6 scroll-mt-20" id="manifesto">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      
+
       <!-- CEO Manifesto & Text (7 Cols) -->
       <div class="lg:col-span-7">
-        <span class="text-xs uppercase font-mono tracking-widest text-laser font-bold">Philosophy & Craftsmanship</span>
-        <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2 mb-6">
-          「受けた仕事は絶対に断らない、妥協しない」<br>
-          職人の感覚と、客観的な品質保証の融合。
+        <span class="text-xs font-mono tracking-[0.18em] text-titanium uppercase font-semibold">05 / Philosophy &amp; Craftsmanship</span>
+        <h2 class="font-serifJp text-2xl sm:text-3xl md:text-[34px] font-semibold text-white mt-3 mb-7 leading-[1.45]">
+          図面の意図を汲み取り、妥協なく削り切る。<br>
+          職人の手感覚と、測定データによる品質保証。
         </h2>
-        
-        <div class="space-y-4 text-sm text-mutedText leading-relaxed">
+
+        <div class="space-y-4 text-sm text-secondaryText leading-[1.9]">
           <p>
-            昭和53年に大田区の一角で父が旋盤1台からスタートした「豊穣金属製作所」。
-            それから45年以上にわたり技術を磨き続け、今では5軸などのデジタル制御機や恒温室付き三次元測定機を揃えるまでに成長しました。
+            昭和53年、父が大田区の一角で旋盤1台から始めた豊穣金属製作所は、45年以上にわたり精密金属加工に向き合い続けてきました。現在ではマシニングセンタや複合加工機、20℃恒温室に設置した三次元測定機を備え、試作から小ロット量産まで一貫して担える体制を整えています。
           </p>
           <p>
-            加工機がどんなに進化しても、最後に図面通りの公差を出し切るために決定的な役割を果たすのは、職人の「目」と「手先の感覚」、精度への責任感です。
-            特に、アルミの薄肉加工時における内部応力の逃がし方や、チタンなどの難削材が発する熱の管理は、長年の実戦経験なくしては不可能です。
+            工作機械がどれほど進歩しても、公差ギリギリの寸法を安定して出し切る場面で最後にものを言うのは、現場の「目」と「手先の感覚」、そして一点ごとに責任を持つ姿勢です。アルミ薄肉加工での内部応力の逃がし方や、チタンなど難削材の切削熱の管理は、機械のカタログ数値だけでは解決できません。
           </p>
           <p>
-            私たちは単なる下請け工場ではありません。
-            設計段階で「加工しやすい（コストを下げられる）形状への最適化」を提案する、エンジニアの最良のパートナーです。
-            「他社で削れないと断られた」図面こそ、私たちの出番です。
+            図面どおりに削るだけでなく、設計段階での加工性やコスト低減につながる形状提案も行っています。「他社では難しいと言われた」「試作1個だけ急ぎで欲しい」といった図面こそ、ぜひ一度ご相談ください。
           </p>
         </div>
 
-        <!-- CEO Sign Profile -->
-        <div class="mt-8 flex gap-4 items-center bg-card border border-borderMetal/60 p-4 rounded-xl max-w-xl">
-          <div class="flex-shrink-0">
-            <span class="block text-xs text-laser font-bold">代表取締役 / 一級機械加工技能士</span>
-            <span class="text-lg font-black text-white mt-1 block font-sans">豊穣 昭雄</span>
+        <!-- CEO Profile Card -->
+        <div class="mt-8 flex flex-col sm:flex-row gap-5 sm:items-center bg-card border border-borderMetal p-5 rounded-lg">
+          <div class="flex-shrink-0 sm:w-44">
+            <span class="block text-[11px] font-mono text-titanium font-medium">代表取締役 / 一級機械加工技能士</span>
+            <span class="font-serifJp text-xl font-semibold text-white mt-1 block tracking-wider">豊穣 昭雄</span>
           </div>
-          <div class="border-l border-borderMetal/50 pl-4 text-xs text-mutedText leading-relaxed">
-            1960年生まれ、大田区育ち。大田区立工業高校卒。都内精密機械メーカーでの8年間の研鑽を経て1988年に入社。
-            現場で削り出しに従事し続け、2005年より2代目代表に就任。国家資格「一級技能士（機械加工）」保持。
+          <div class="sm:border-l sm:border-borderMetal sm:pl-5 text-xs text-secondaryText leading-relaxed">
+            1960年生まれ、大田区育ち。大田区立工業高校卒業後、都内精密機械メーカーで8年間研鑽を積み、1988年に入社。現場で切削加工に従事し続け、2005年より2代目代表に就任。国家資格「一級技能士（機械加工）」保持。
           </div>
         </div>
       </div>
 
-      <!-- CEO Image & Visual stats (5 Cols) -->
-      <div class="lg:col-span-5 space-y-6">
-        <div class="border-2 border-borderMetal rounded-2xl overflow-hidden relative aspect-[4/5] bg-card">
-          <img src="images/factory_ceo.webp" alt="豊穣昭雄 代表取締役" class="w-full h-full object-cover">
-          <div class="absolute inset-0 bg-gradient-to-t from-steel via-transparent to-transparent"></div>
-          
-          <div class="absolute bottom-6 left-6 right-6 bg-card/90 border border-borderMetal/80 rounded-xl p-4 backdrop-blur-md">
-            <span class="text-[10px] font-mono text-laser uppercase font-bold tracking-widest">Trust Metrics</span>
-            <div class="grid grid-cols-3 gap-2 text-center mt-2 font-mono">
+      <!-- CEO Image & Trust Metrics (5 Cols) -->
+      <div class="lg:col-span-5">
+        <div class="border border-borderStrong rounded-lg overflow-hidden relative aspect-[4/5] bg-card">
+          <img src="images/factory_ceo.webp" alt="株式会社豊穣金属製作所 代表取締役 豊穣昭雄" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-[#0b111a] via-[#0b111a]/20 to-transparent"></div>
+
+          <div class="absolute bottom-5 left-5 right-5 bg-steel/92 border border-borderStrong rounded-md p-4 backdrop-blur-md">
+            <span class="text-[10px] font-mono text-titanium uppercase font-semibold tracking-[0.18em] block mb-2.5">Track Record</span>
+            <div class="grid grid-cols-3 gap-2 text-center font-mono">
               <div>
-                <span class="block text-xl font-black text-white">48年</span>
-                <span class="text-[9px] text-mutedText">工場業歴</span>
+                <span class="block text-xl font-bold text-white">48年</span>
+                <span class="text-[10px] text-mutedText font-sans">工場業歴</span>
               </div>
-              <div class="border-x border-borderMetal/50">
-                <span class="block text-xl font-black text-white">2,000件</span>
-                <span class="text-[9px] text-mutedText">累計試作数</span>
+              <div class="border-x border-borderMetal">
+                <span class="block text-xl font-bold text-white">2,000件</span>
+                <span class="text-[10px] text-mutedText font-sans">累計試作数</span>
               </div>
               <div>
-                <span class="block text-xl font-black text-white">100%</span>
-                <span class="text-[9px] text-mutedText">納期遵守率</span>
+                <span class="block text-xl font-bold text-white">100%</span>
+                <span class="text-[10px] text-mutedText font-sans">納期遵守率</span>
               </div>
             </div>
           </div>
@@ -986,62 +1025,70 @@
     </div>
   </section>
 
-  <!-- FAQ Section -->
-  <section class="py-24 bg-[#0A0D14] border-t border-borderMetal">
+  <!-- 06. FAQ Section -->
+  <section class="py-24 lg:py-28 bg-band border-y border-borderMetal">
     <div class="max-w-4xl mx-auto px-6">
-      <div class="text-center mb-16">
-        <span class="text-xs uppercase font-mono tracking-widest text-laser font-bold">Frequently Asked Questions</span>
-        <h2 class="text-3xl font-extrabold text-white mt-2">よくあるご質問 (FAQ)</h2>
-        <p class="text-sm text-mutedText mt-4">設計者・購買担当者からいただく、加工・取引に関する代表的な質問をまとめています。</p>
+      <div class="text-center mb-12">
+        <span class="text-xs font-mono tracking-[0.18em] text-titanium uppercase font-semibold">06 / FAQ</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-2">よくあるご質問</h2>
+        <p class="text-sm text-secondaryText mt-3">設計・調達ご担当者様から多くいただくご質問をまとめました。</p>
       </div>
 
-      <div class="space-y-4">
-        
+      <div class="space-y-3">
+
         <!-- Q1 -->
-        <div class="faq-item bg-card border border-borderMetal rounded-xl transition-all">
-          <button class="faq-trigger w-full flex justify-between items-center p-6 text-left focus:outline-none">
-            <span class="text-sm font-bold text-white pr-4">Q. 3D CADデータだけで、2次元の紙図面（公差指定等）がなくても見積もり・加工は可能ですか？</span>
-            <i data-lucide="chevron-down" class="w-5 h-5 text-mutedText transform transition-transform duration-300"></i>
+        <div class="faq-item bg-card border border-borderMetal rounded-lg">
+          <button type="button" class="faq-trigger w-full flex justify-between items-center p-5 sm:p-6 text-left" aria-expanded="false">
+            <span class="text-sm font-semibold text-white pr-4 flex items-baseline gap-3">
+              <span class="font-mono text-titanium text-xs">Q1</span>
+              <span>3D CADデータだけで、2次元図面（公差指定等）がなくても見積もり・加工は可能ですか？</span>
+            </span>
+            <i data-lucide="chevron-down" class="faq-chevron w-4 h-4 text-mutedText flex-shrink-0 transition-transform duration-300"></i>
           </button>
-          <div class="faq-content hidden px-6 pb-6 text-xs text-mutedText leading-relaxed border-t border-borderMetal/20 pt-4">
-            A. はい、STEP, IGES, Parasolidなどの3Dモデルデータだけでも加工対応可能です。
-            一般公差以外のミクロン単位の精密公差指定やねじ穴などの特殊仕様がある場合は、簡易的なPDF図面やテキスト指示を添えていただければ、そちらに基づいて仕上げます。
+          <div class="faq-content hidden px-5 sm:px-6 pb-5 sm:pb-6 text-xs sm:text-[13px] text-secondaryText leading-relaxed border-t border-borderMetal pt-4">
+            はい、STEP・IGES・Parasolidなどの3Dデータのみでもお見積り・加工が可能です。一般公差以外の精密公差やねじ穴など特殊仕様がある場合は、簡易的なPDF図面やテキストメモを添えていただければ、その内容に沿って仕上げます。
           </div>
         </div>
 
         <!-- Q2 -->
-        <div class="faq-item bg-card border border-borderMetal rounded-xl transition-all">
-          <button class="faq-trigger w-full flex justify-between items-center p-6 text-left focus:outline-none">
-            <span class="text-sm font-bold text-white pr-4">Q. 試作開発用で1個だけの超短納期品なのですが、対応可能ですか？</span>
-            <i data-lucide="chevron-down" class="w-5 h-5 text-mutedText transform transition-transform duration-300"></i>
+        <div class="faq-item bg-card border border-borderMetal rounded-lg">
+          <button type="button" class="faq-trigger w-full flex justify-between items-center p-5 sm:p-6 text-left" aria-expanded="false">
+            <span class="text-sm font-semibold text-white pr-4 flex items-baseline gap-3">
+              <span class="font-mono text-titanium text-xs">Q2</span>
+              <span>試作開発用で1個だけの短納期品ですが、対応できますか？</span>
+            </span>
+            <i data-lucide="chevron-down" class="faq-chevron w-4 h-4 text-mutedText flex-shrink-0 transition-transform duration-300"></i>
           </button>
-          <div class="faq-content hidden px-6 pb-6 text-xs text-mutedText leading-relaxed border-t border-borderMetal/20 pt-4">
-            A. はい、1個からの試作に完全対応しております。
-            大田区内の材料手配ネットワークと、自社の稼働スケジュール調整により、特急納期（最短3〜4日）での出荷にも最大限努力いたします。図面送付時に「特急希望」とお申し付けください。
+          <div class="faq-content hidden px-5 sm:px-6 pb-5 sm:pb-6 text-xs sm:text-[13px] text-secondaryText leading-relaxed border-t border-borderMetal pt-4">
+            はい、1個からの試作に対応しております。大田区内の材料手配網と自社工程の調整により、特急納期（最短3〜4営業日）での出荷にも柔軟に対応します。図面送付時に「特急希望」とお知らせください。
           </div>
         </div>
 
         <!-- Q3 -->
-        <div class="faq-item bg-card border border-borderMetal rounded-xl transition-all">
-          <button class="faq-trigger w-full flex justify-between items-center p-6 text-left focus:outline-none">
-            <span class="text-sm font-bold text-white pr-4">Q. 納品時に三次元測定機による測定成績書（検査表）を添付してもらえますか？</span>
-            <i data-lucide="chevron-down" class="w-5 h-5 text-mutedText transform transition-transform duration-300"></i>
+        <div class="faq-item bg-card border border-borderMetal rounded-lg">
+          <button type="button" class="faq-trigger w-full flex justify-between items-center p-5 sm:p-6 text-left" aria-expanded="false">
+            <span class="text-sm font-semibold text-white pr-4 flex items-baseline gap-3">
+              <span class="font-mono text-titanium text-xs">Q3</span>
+              <span>納品時に三次元測定機による測定成績書（検査表）を添付してもらえますか？</span>
+            </span>
+            <i data-lucide="chevron-down" class="faq-chevron w-4 h-4 text-mutedText flex-shrink-0 transition-transform duration-300"></i>
           </button>
-          <div class="faq-content hidden px-6 pb-6 text-xs text-mutedText leading-relaxed border-t border-borderMetal/20 pt-4">
-            A. はい、対応可能です。
-            ご依頼時に「検査成績書希望」とご指示いただければ、CNC三次元測定機等により幾何公差を測定し、完成品に検査データを添付して出荷いたします（測定箇所が多い場合は別途測定費をいただく場合がございます）。
+          <div class="faq-content hidden px-5 sm:px-6 pb-5 sm:pb-6 text-xs sm:text-[13px] text-secondaryText leading-relaxed border-t border-borderMetal pt-4">
+            はい、対応可能です。ご依頼時に「検査成績書希望」とお伝えいただければ、恒温室のCNC三次元測定機で幾何公差を測定し、製品に添付して納品します（測定点数が多い場合は別途測定費をいただくことがあります）。
           </div>
         </div>
 
         <!-- Q4 -->
-        <div class="faq-item bg-card border border-borderMetal rounded-xl transition-all">
-          <button class="faq-trigger w-full flex justify-between items-center p-6 text-left focus:outline-none">
-            <span class="text-sm font-bold text-white pr-4">Q. 秘密保持契約 (NDA) を締結してから図面を送付したいのですが。</span>
-            <i data-lucide="chevron-down" class="w-5 h-5 text-mutedText transform transition-transform duration-300"></i>
+        <div class="faq-item bg-card border border-borderMetal rounded-lg">
+          <button type="button" class="faq-trigger w-full flex justify-between items-center p-5 sm:p-6 text-left" aria-expanded="false">
+            <span class="text-sm font-semibold text-white pr-4 flex items-baseline gap-3">
+              <span class="font-mono text-titanium text-xs">Q4</span>
+              <span>秘密保持契約（NDA）を締結してから図面を送付したいのですが。</span>
+            </span>
+            <i data-lucide="chevron-down" class="faq-chevron w-4 h-4 text-mutedText flex-shrink-0 transition-transform duration-300"></i>
           </button>
-          <div class="faq-content hidden px-6 pb-6 text-xs text-mutedText leading-relaxed border-t border-borderMetal/20 pt-4">
-            A. 貴社でご用意いただいたNDAフォーマット、または当社の標準NDAひな形にて、メール等で即日署名・電子締結を行ってから図面データを共有いただくフローに対応しております。
-            お問い合わせフォームの「事前NDA締結を希望する」にチェックを入れてご連絡ください。
+          <div class="faq-content hidden px-5 sm:px-6 pb-5 sm:pb-6 text-xs sm:text-[13px] text-secondaryText leading-relaxed border-t border-borderMetal pt-4">
+            貴社指定のNDA書式、または当社の標準ひな形にて、電子署名等で即日締結した後に図面をお預かりできます。下記フォームの「事前秘密保持契約（NDA）締結を希望する」にチェックを入れてご連絡ください。
           </div>
         </div>
 
@@ -1049,43 +1096,42 @@
     </div>
   </section>
 
-  <!-- CAD File Upload RFQ Form Section (見積もりフォーム) -->
-  <section class="py-24 max-w-4xl mx-auto px-6 scroll-mt-20" id="quote-section">
+  <!-- 07. CAD File Upload RFQ Form Section (見積もりフォーム) -->
+  <section class="py-24 lg:py-28 max-w-4xl mx-auto px-6 scroll-mt-20" id="quote-section">
     <div class="text-center mb-12">
-      <span class="text-xs uppercase font-mono tracking-widest text-orangeAccent font-bold">Request for Quote</span>
-      <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2">24h以内回答・図面送信フォーム</h2>
-      <p class="text-sm text-mutedText mt-4">STEP / DXF / PDF / ZIP対応。暗号化送信および厳重なデータ保管を保証します。</p>
+      <span class="text-xs font-mono tracking-[0.18em] text-titanium uppercase font-semibold">07 / Request for Quote</span>
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white mt-2">図面送信・お見積りフォーム</h2>
+      <p class="text-sm text-secondaryText mt-3">STEP / DXF / PDF / ZIP対応。お見積りは無料、原則24時間以内にご回答いたします。</p>
     </div>
 
-    <div class="bg-card border border-borderMetal rounded-2xl p-6 md:p-10 backdrop-blur-md relative">
-      
-      <!-- Contact Form -->
+    <div class="machined-card rounded-lg p-6 sm:p-10">
+
       <form id="quote-form" class="space-y-6">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div class="space-y-2">
-            <label for="company" class="text-xs font-bold text-mutedText block">貴社名 / 大学・機関名</label>
-            <input type="text" id="company" class="w-full bg-steel border border-borderMetal rounded-lg p-3 text-sm text-white focus:border-laser focus:outline-none transition-colors" placeholder="例：〇〇機械株式会社">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div>
+            <label for="company" class="text-xs font-medium text-secondaryText block mb-2">貴社名 / 大学・機関名</label>
+            <input type="text" id="company" class="field-input" placeholder="例：〇〇機械株式会社">
           </div>
-          <div class="space-y-2">
-            <label for="dept" class="text-xs font-bold text-mutedText block">部署名 / 役職</label>
-            <input type="text" id="dept" class="w-full bg-steel border border-borderMetal rounded-lg p-3 text-sm text-white focus:border-laser focus:outline-none transition-colors" placeholder="例：開発設計部 調達課">
+          <div>
+            <label for="dept" class="text-xs font-medium text-secondaryText block mb-2">部署名 / 役職</label>
+            <input type="text" id="dept" class="field-input" placeholder="例：開発設計部 調達課">
           </div>
-          <div class="space-y-2">
-            <label for="name" class="text-xs font-bold text-white block">お名前 <span class="text-orangeAccent font-bold">*必須</span></label>
-            <input type="text" id="name" required class="w-full bg-steel border border-borderMetal rounded-lg p-3 text-sm text-white focus:border-laser focus:outline-none transition-colors" placeholder="例：山田 太郎">
+          <div>
+            <label for="name" class="text-xs font-medium text-white block mb-2">お名前 <span class="text-vermilion font-mono text-[11px] ml-1">必須</span></label>
+            <input type="text" id="name" required class="field-input" placeholder="例：山田 太郎">
           </div>
-          <div class="space-y-2">
-            <label for="email" class="text-xs font-bold text-white block">メールアドレス <span class="text-orangeAccent font-bold">*必須</span></label>
-            <input type="email" id="email" required class="w-full bg-steel border border-borderMetal rounded-lg p-3 text-sm text-white focus:border-laser focus:outline-none transition-colors" placeholder="例：name@example.com">
+          <div>
+            <label for="email" class="text-xs font-medium text-white block mb-2">メールアドレス <span class="text-vermilion font-mono text-[11px] ml-1">必須</span></label>
+            <input type="email" id="email" required class="field-input" placeholder="例：name@example.com">
           </div>
-          <div class="space-y-2">
-            <label for="phone" class="text-xs font-bold text-mutedText block">電話番号</label>
-            <input type="tel" id="phone" class="w-full bg-steel border border-borderMetal rounded-lg p-3 text-sm text-white focus:border-laser focus:outline-none transition-colors" placeholder="例：03-3741-XXXX">
+          <div>
+            <label for="phone" class="text-xs font-medium text-secondaryText block mb-2">電話番号</label>
+            <input type="tel" id="phone" class="field-input font-mono" placeholder="例：03-3741-XXXX">
           </div>
-          <div class="space-y-2">
-            <label for="rfq-delivery" class="text-xs font-bold text-mutedText block">ご希望の納期</label>
-            <select id="rfq-delivery" class="w-full bg-steel border border-borderMetal rounded-lg p-3 text-sm text-white focus:border-laser focus:outline-none transition-colors font-bold">
-              <option value="normal">通常納期希望（7〜10日程度）</option>
+          <div>
+            <label for="rfq-delivery" class="text-xs font-medium text-secondaryText block mb-2">ご希望納期</label>
+            <select id="rfq-delivery" class="field-input font-medium">
+              <option value="normal">通常納期希望（7〜10営業日程度）</option>
               <option value="express">特急対応希望（特急料金相談可）</option>
               <option value="not-specified">特に指定なし（お見積りのみ）</option>
             </select>
@@ -1093,106 +1139,109 @@
         </div>
 
         <!-- Drag & Drop Zone -->
-        <div class="space-y-2">
-          <label class="text-xs font-bold text-white block">図面データ・3Dモデル添付 <span class="text-mutedText">(複数ファイル可)</span></label>
-          <div id="dropzone" class="border-2 border-dashed border-borderMetal/60 hover:border-laser bg-steel/30 rounded-xl p-8 text-center cursor-pointer transition-all flex flex-col items-center justify-center gap-3">
+        <div>
+          <label class="text-xs font-medium text-white block mb-2">図面データ・3Dモデル添付 <span class="text-mutedText font-normal">（複数ファイル可）</span></label>
+          <div id="dropzone" tabindex="0" role="button" aria-label="図面ファイルを選択またはドラッグ＆ドロップ" class="border border-dashed border-borderStrong hover:border-steelBlue bg-steel/70 rounded-md p-7 text-center cursor-pointer transition-colors flex flex-col items-center justify-center gap-2.5">
             <input type="file" id="file-input" class="hidden" multiple accept=".step,.stp,.dxf,.dwg,.pdf,.zip,.rar,.png,.jpg,.jpeg">
-            <div class="p-3 rounded-full bg-steel/50 text-mutedText group-hover:text-laser transition-colors" id="dropzone-icon-container">
-              <i data-lucide="file-up" class="w-8 h-8 text-mutedText"></i>
+            <div class="p-2.5 rounded-md bg-card border border-borderMetal text-titanium" id="dropzone-icon-container">
+              <i data-lucide="file-up" class="w-6 h-6"></i>
             </div>
             <div>
-              <span class="text-sm font-bold text-white block">ファイルをドラッグ＆ドロップ、またはブラウズ</span>
-              <span class="text-[10px] text-mutedText block mt-1">対応形式: STEP, DXF, PDF, ZIP 等 (1ファイル最大 50MB)</span>
+              <span class="text-sm font-medium text-white block">ファイルをドラッグ＆ドロップ、またはクリックして選択</span>
+              <span class="text-[11px] font-mono text-mutedText block mt-1">STEP / DXF / DWG / PDF / ZIP 等（1ファイル最大 50MB）</span>
             </div>
           </div>
-          <!-- Selected File List -->
-          <div id="file-list" class="space-y-2 mt-2"></div>
+          <div id="file-list" class="space-y-2 mt-2.5"></div>
         </div>
 
-        <div class="space-y-2">
-          <label for="message-body" class="text-xs font-bold text-white block">ご相談内容（材質、数量、公差、希望仕上げ、熱処理など） <span class="text-orangeAccent font-bold">*必須</span></label>
-          <textarea id="message-body" required class="w-full bg-steel border border-borderMetal rounded-lg p-3 text-sm text-white min-h-[120px] focus:border-laser focus:outline-none transition-colors" placeholder="図面の指定材質、試作数量、部分的な幾何公差指定（例：同軸度0.01指定あり）、検査成績書添付の有無、表面処理などのご指定をご入力ください。"></textarea>
+        <div>
+          <label for="message-body" class="text-xs font-medium text-white block mb-2">ご相談内容（材質・数量・公差・表面処理・熱処理など） <span class="text-vermilion font-mono text-[11px] ml-1">必須</span></label>
+          <textarea id="message-body" required class="field-input min-h-[128px] leading-relaxed" placeholder="例：A5052 / 試作3個 / 同軸度0.01指定あり / 検査成績書添付希望 / アルマイト処理の有無など"></textarea>
         </div>
 
         <!-- NDA Consent Checkbox -->
-        <div class="bg-steel/40 border border-borderMetal/40 p-4 rounded-xl space-y-3">
+        <div class="bg-steel border border-borderMetal p-4 rounded-md space-y-3">
           <div class="flex items-start gap-3">
-            <input type="checkbox" id="nda-check" class="mt-1 accent-laser">
-            <label for="nda-check" class="text-xs text-mutedText leading-relaxed select-none">
-              <span class="font-bold text-white block">事前秘密保持契約 (NDA) 締結を希望する</span>
-              見積もり前の正式なNDA締結が必要な場合は、チェックを入れてください。当社の標準NDAひな形（または貴社指定書式）の電子署名手続きを当日〜翌営業日以内に行います。
+            <input type="checkbox" id="nda-check" class="mt-1 accent-steelBlue w-4 h-4">
+            <label for="nda-check" class="text-xs text-secondaryText leading-relaxed select-none cursor-pointer">
+              <span class="font-semibold text-white block mb-0.5">事前秘密保持契約（NDA）締結を希望する</span>
+              お見積り前のNDA締結が必要な場合はチェックを入れてください。当社標準ひな形または貴社指定書式にて、当日〜翌営業日以内に電子署名等で手続きいたします。
             </label>
           </div>
-          <div class="text-[10px] text-mutedText leading-relaxed pl-6 border-t border-borderMetal/30 pt-2 flex items-center gap-1">
-            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-laser flex-shrink-0"></i>
-            <span>送信された全ての個人情報および図面データはSSL通信で暗号化され、情報漏洩対策を徹底しています。</span>
+          <div class="text-[11px] text-mutedText leading-relaxed pl-7 border-t border-borderMetal pt-2.5 flex items-center gap-1.5">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-titanium flex-shrink-0"></i>
+            <span>送信された個人情報および図面データはSSL通信で暗号化され、設計室専用PCにて厳重に管理します。</span>
           </div>
         </div>
 
-        <button type="submit" id="quote-submit-btn" class="w-full bg-orangeAccent hover:bg-orange-600 text-white font-bold py-4 rounded-xl text-sm flex items-center justify-center gap-2 shadow-lg shadow-orange-500/20 transition-all">
-          <i data-lucide="file-up" class="w-5 h-5"></i>
-          <span>この内容で見積もり・技術相談を送る (無料)</span>
+        <button type="submit" id="quote-submit-btn" class="w-full bg-vermilion hover:bg-vermilionHover text-white font-semibold py-4 rounded-md text-sm flex items-center justify-center gap-2 transition-colors">
+          <i data-lucide="file-up" class="w-4 h-4"></i>
+          <span>この内容でお見積り・技術相談を送信する</span>
         </button>
       </form>
 
     </div>
   </section>
 
-  <!-- Company Profile Section (会社概要) -->
-  <section class="py-24 max-w-7xl mx-auto px-6 border-t border-borderMetal scroll-mt-20" id="about">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-      
+  <!-- 08. Company Profile Section (会社概要) -->
+  <section class="py-24 lg:py-28 max-w-7xl mx-auto px-6 border-t border-borderMetal scroll-mt-20" id="about">
+    <div class="pb-8 mb-10 border-b border-borderMetal">
+      <span class="text-xs font-mono tracking-[0.18em] text-titanium uppercase font-semibold">08 / Company Profile</span>
+      <h2 class="text-2xl sm:text-3xl font-bold text-white mt-2">会社概要・アクセス</h2>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
       <!-- Table Info (7 Cols) -->
       <div class="lg:col-span-7">
-        <h2 class="text-2xl font-black text-white mb-6 flex items-center gap-2 font-sans">
-          <i data-lucide="cpu" class="text-laser"></i>
-          <span>会社概要</span>
-        </h2>
-        
-        <div class="overflow-hidden border border-borderMetal rounded-xl">
-          <table class="w-full text-left text-xs font-mono">
+        <div class="overflow-hidden border border-borderMetal rounded-lg bg-card">
+          <table class="spec-table text-left text-xs sm:text-[13px]">
             <tbody>
-              <tr class="border-b border-borderMetal bg-card/40">
-                <th class="p-4 font-bold text-white w-40">会社名</th>
-                <td class="p-4 text-mutedText">株式会社豊穣金属製作所</td>
+              <tr>
+                <th class="p-4 font-semibold text-white w-36 sm:w-44 bg-steel/50 align-top">会社名</th>
+                <td class="p-4 text-secondaryText">株式会社豊穣金属製作所</td>
               </tr>
-              <tr class="border-b border-borderMetal">
-                <th class="p-4 font-bold text-white w-40">代表者</th>
-                <td class="p-4 text-mutedText">代表取締役 豊穣 昭雄</td>
+              <tr>
+                <th class="p-4 font-semibold text-white bg-steel/50 align-top">代表者</th>
+                <td class="p-4 text-secondaryText">代表取締役 豊穣 昭雄</td>
               </tr>
-              <tr class="border-b border-borderMetal bg-card/40">
-                <th class="p-4 font-bold text-white w-40">創業</th>
-                <td class="p-4 text-mutedText">1978年（昭和53年）10月</td>
+              <tr>
+                <th class="p-4 font-semibold text-white bg-steel/50 align-top">創業</th>
+                <td class="p-4 text-secondaryText font-mono">1978年（昭和53年）10月</td>
               </tr>
-              <tr class="border-b border-borderMetal">
-                <th class="p-4 font-bold text-white w-40">設立</th>
-                <td class="p-4 text-mutedText">1988年（昭和63年）4月（法人化）</td>
+              <tr>
+                <th class="p-4 font-semibold text-white bg-steel/50 align-top">設立</th>
+                <td class="p-4 text-secondaryText font-mono">1988年（昭和63年）4月（法人化）</td>
               </tr>
-              <tr class="border-b border-borderMetal bg-card/40">
-                <th class="p-4 font-bold text-white w-40">資本金</th>
-                <td class="p-4 text-mutedText">10,000,000円</td>
+              <tr>
+                <th class="p-4 font-semibold text-white bg-steel/50 align-top">資本金</th>
+                <td class="p-4 text-secondaryText font-mono">10,000,000円</td>
               </tr>
-              <tr class="border-b border-borderMetal">
-                <th class="p-4 font-bold text-white w-40">従業員数</th>
-                <td class="p-4 text-mutedText">12名（技術者、職人、パートスタッフ含む）</td>
+              <tr>
+                <th class="p-4 font-semibold text-white bg-steel/50 align-top">従業員数</th>
+                <td class="p-4 text-secondaryText">12名（技術者、職人、パートスタッフ含む）</td>
               </tr>
-              <tr class="border-b border-borderMetal bg-card/40">
-                <th class="p-4 font-bold text-white w-40">所在地</th>
-                <td class="p-4 text-mutedText">〒144-0044 東京都大田区本羽田2-3-4</td>
+              <tr>
+                <th class="p-4 font-semibold text-white bg-steel/50 align-top">所在地</th>
+                <td class="p-4 text-secondaryText">〒144-0044 東京都大田区本羽田2-3-4</td>
               </tr>
-              <tr class="border-b border-borderMetal">
-                <th class="p-4 font-bold text-white w-40">事業内容</th>
-                <td class="p-4 text-mutedText">
+              <tr>
+                <th class="p-4 font-semibold text-white bg-steel/50 align-top">電話番号</th>
+                <td class="p-4 text-secondaryText font-mono">03-3741-XXXX</td>
+              </tr>
+              <tr>
+                <th class="p-4 font-semibold text-white bg-steel/50 align-top">事業内容</th>
+                <td class="p-4 text-secondaryText">
                   <ul class="list-disc pl-4 space-y-1">
                     <li>各種金属・樹脂の精密機械加工（マシニング、NC旋盤）</li>
                     <li>新製品開発に伴う試作加工、小ロット精密部品生産</li>
-                    <li>治工具および専用ジグの設計・製作</li>
+                    <li>治工具および専用治具の設計・製作</li>
                   </ul>
                 </td>
               </tr>
-              <tr class="border-b border-borderMetal bg-card/40">
-                <th class="p-4 font-bold text-white w-40">主要取引設備</th>
-                <td class="p-4 text-mutedText">
+              <tr>
+                <th class="p-4 font-semibold text-white bg-steel/50 align-top">主要設備</th>
+                <td class="p-4 text-secondaryText">
                   <ul class="list-disc pl-4 space-y-1">
                     <li>立形マシニングセンタ（ファナック製など） 3台</li>
                     <li>NC旋盤（オークマ製など） 2台</li>
@@ -1202,43 +1251,57 @@
                   </ul>
                 </td>
               </tr>
-              <tr class="border-b border-borderMetal">
-                <th class="p-4 font-bold text-white w-40">主要取引先</th>
-                <td class="p-4 text-mutedText">
-                  〇〇精機株式会社、〇〇重工業株式会社、東京工業大学 研究室、他民間メーカー多数
-                </td>
+              <tr>
+                <th class="p-4 font-semibold text-white bg-steel/50 align-top">主要取引先</th>
+                <td class="p-4 text-secondaryText">〇〇精機株式会社、〇〇重工業株式会社、東京工業大学 研究室、他民間メーカー多数</td>
               </tr>
-              <tr class="border-b border-borderMetal bg-card/40">
-                <th class="p-4 font-bold text-white w-40">主要取引銀行</th>
-                <td class="p-4 text-mutedText">城南信用金庫 羽田支店、さわやか信用金庫、みずほ銀行</td>
+              <tr>
+                <th class="p-4 font-semibold text-white bg-steel/50 align-top">主要取引銀行</th>
+                <td class="p-4 text-secondaryText">城南信用金庫 羽田支店、さわやか信用金庫、みずほ銀行</td>
               </tr>
             </tbody>
           </table>
         </div>
       </div>
 
-      <!-- Map & Factory (5 Cols) -->
-      <div class="lg:col-span-5 flex flex-col justify-between gap-6">
-        <div class="border border-borderMetal rounded-xl p-6 bg-card flex flex-col justify-between h-full">
+      <!-- Access & Direct Contact (5 Cols) -->
+      <div class="lg:col-span-5 flex flex-col gap-6">
+        <div class="machined-card rounded-lg p-6 flex flex-col justify-between flex-1">
           <div>
-            <h3 class="text-sm font-bold text-white mb-2 flex items-center gap-1.5 font-sans">
-              <i data-lucide="scale" class="text-laser w-4 h-4"></i>
-              <span>アクセスマップ</span>
+            <h3 class="text-sm font-bold text-white mb-3 flex items-center gap-2">
+              <i data-lucide="map-pin" class="text-titanium w-4 h-4"></i>
+              <span>工場アクセス</span>
             </h3>
-            <p class="text-xs text-mutedText leading-relaxed">
+            <p class="text-xs sm:text-[13px] text-secondaryText leading-relaxed">
               〒144-0044 東京都大田区本羽田2-3-4<br>
               ・京浜急行空港線「糀谷駅」より徒歩12分<br>
               ・産業道路近く（トラック・資材搬入可能）
             </p>
           </div>
-          <div class="h-44 bg-steel rounded-lg border border-borderMetal/50 flex flex-col items-center justify-center text-center p-4 my-4">
-            <i data-lucide="scale" class="w-8 h-8 text-laser/60 mb-2"></i>
-            <span class="text-xs font-bold text-white">Google Mapでルートを確認する</span>
-            <p class="text-[10px] text-mutedText mt-1">羽田空港、主要幹線道路からアクセス良好</p>
+
+          <div class="h-44 bg-steel bg-blueprint-grid rounded-md border border-borderMetal flex flex-col items-center justify-center text-center p-5 my-5">
+            <div class="w-10 h-10 rounded-full bg-card border border-borderStrong flex items-center justify-center text-titanium mb-3">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            <span class="text-xs font-semibold text-white">東京都大田区本羽田2-3-4</span>
+            <p class="text-[11px] text-mutedText mt-1">羽田空港・主要幹線道路からのアクセス良好</p>
           </div>
-          <a href="https://maps.google.com/?q=東京都大田区本羽田2-3-4" target="_blank" rel="noopener noreferrer" class="w-full bg-white/5 border border-borderMetal hover:bg-white/10 text-white font-bold py-2.5 rounded-lg text-xs text-center flex items-center justify-center gap-2">
-            <span>Google Mapで開く</span>
-            <i data-lucide="file-up" class="w-3 h-3 rotate-45"></i>
+
+          <a href="https://maps.google.com/?q=東京都大田区本羽田2-3-4" target="_blank" rel="noopener noreferrer" class="w-full bg-steel border border-borderStrong hover:bg-elevated text-white font-medium py-3 rounded-md text-xs text-center flex items-center justify-center gap-2 transition-colors">
+            <span>Google Mapでルートを確認する</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 text-titanium"></i>
+          </a>
+        </div>
+
+        <div class="machined-card rounded-lg p-6">
+          <span class="text-[10px] font-mono uppercase tracking-[0.18em] text-titanium block">Direct Technical Desk</span>
+          <h3 class="text-sm font-bold text-white mt-1.5">お電話での技術相談・お急ぎの案件</h3>
+          <p class="text-xs text-secondaryText mt-2 leading-relaxed">
+            図面が手元にある状態でお電話いただければ、加工可否や概算日程の目安をその場でお伝えします。
+          </p>
+          <a href="tel:03-3741-XXXX" class="mt-4 inline-flex items-center gap-2.5 text-lg font-mono font-bold text-white hover:text-titanium transition-colors">
+            <i data-lucide="phone" class="w-4 h-4 text-titanium"></i>
+            <span>03-3741-XXXX</span>
           </a>
         </div>
       </div>
@@ -1247,55 +1310,53 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-[#0A0D14] border-t border-borderMetal py-12 text-xs text-mutedText">
+  <footer class="bg-band border-t border-borderMetal py-12 text-xs text-mutedText">
     <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-8 mb-8">
-      
-      <!-- Brand Info (6 Cols) -->
-      <div class="md:col-span-6 space-y-4">
-        <span class="text-lg font-black text-white block font-sans">株式会社豊穣金属製作所</span>
-        <p class="max-w-md leading-relaxed text-mutedText">
-          大田区から日本の精密ものづくり・開発設計を支える金属加工パートナー。
-          マシニング加工、NC旋盤加工、難削材チタン切削等においてミクロン単位の公差保証体制を誇ります。
+
+      <div class="md:col-span-6 space-y-3">
+        <span class="text-base font-bold text-white block">株式会社豊穣金属製作所</span>
+        <p class="max-w-md leading-relaxed text-secondaryText">
+          昭和53年創業、東京都大田区の精密金属加工工場。マシニング加工、NC旋盤・複合加工、チタン等の難削材切削から三次元測定機による検査まで一貫して対応します。
+        </p>
+        <p class="font-mono text-[11px] text-mutedText">
+          〒144-0044 東京都大田区本羽田2-3-4 / TEL 03-3741-XXXX
         </p>
       </div>
 
-      <!-- Quick Links (6 Cols) -->
-      <div class="md:col-span-6 flex flex-wrap gap-x-8 gap-y-4 md:justify-end text-sm font-bold font-sans">
-        <a href="#" class="hover:text-white transition-colors">ホーム</a>
+      <div class="md:col-span-6 flex flex-wrap gap-x-7 gap-y-3 md:justify-end items-start text-[13px] font-medium text-secondaryText">
+        <a href="#hero" class="hover:text-white transition-colors">ホーム</a>
         <a href="#capabilities" class="hover:text-white transition-colors">対応スペック</a>
-        <a href="#equipment" class="hover:text-white transition-colors">設備と検査</a>
+        <a href="#equipment" class="hover:text-white transition-colors">設備・検査</a>
         <a href="#portfolio" class="hover:text-white transition-colors">加工実績</a>
+        <a href="#manifesto" class="hover:text-white transition-colors">ものづくりへの姿勢</a>
         <a href="#quote-section" class="hover:text-white transition-colors">図面見積もり</a>
       </div>
 
     </div>
 
-    <!-- Bottom -->
-    <div class="max-w-7xl mx-auto px-6 pt-6 border-t border-borderMetal/30 flex flex-col sm:flex-row justify-between items-center gap-4 text-[10px]">
-      <span>&copy; 2026 Hojo Metal Works Co., Ltd. All Rights Reserved.</span>
-      <div class="flex gap-4">
-        <a href="#" class="hover:text-white">プライバシーポリシー</a>
-        <span>|</span>
-        <span class="text-mutedText">国家資格一級技能士（機械加工）在籍</span>
+    <div class="max-w-7xl mx-auto px-6 pt-6 border-t border-borderMetal flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px]">
+      <span class="font-mono">&copy; 2026 Hojo Metal Works Co., Ltd. All Rights Reserved.</span>
+      <div class="flex items-center gap-4">
+        <a href="#quote-section" class="hover:text-white transition-colors">図面データ管理方針</a>
+        <span class="text-borderStrong">|</span>
+        <span>国家資格 一級機械加工技能士在籍 / ISO9001認証取得</span>
       </div>
     </div>
   </footer>
 
   <!-- Mobile Sticky Bottom CTA Bar -->
-  <div class="fixed bottom-0 left-0 w-full z-50 p-3 bg-card/90 backdrop-blur-lg border-t border-borderMetal flex gap-2 lg:hidden shadow-2xl">
-    <a href="tel:03-3741-XXXX" class="flex-1 bg-steel border border-borderMetal hover:bg-white/5 text-white font-bold py-3.5 rounded-xl text-xs flex items-center justify-center gap-2">
-      <i data-lucide="scale" class="w-4 h-4 text-laser"></i>
-      <span>電話で技術相談</span>
+  <div class="fixed bottom-0 left-0 w-full z-40 p-3 bg-steel/95 backdrop-blur-md border-t border-borderMetal flex gap-2.5 lg:hidden shadow-2xl">
+    <a href="tel:03-3741-XXXX" class="flex-1 bg-card border border-borderStrong hover:bg-elevated text-white font-semibold py-3 rounded-md text-xs flex items-center justify-center gap-2 transition-colors">
+      <i data-lucide="phone" class="w-4 h-4 text-titanium"></i>
+      <span>電話で相談</span>
     </a>
-    <a href="#quote-section" class="flex-[1.5] bg-orangeAccent hover:bg-orange-600 text-white font-bold py-3.5 rounded-xl text-xs flex items-center justify-center gap-2 shadow-lg shadow-orange-500/20">
+    <a href="#quote-section" class="flex-[1.5] bg-vermilion hover:bg-vermilionHover text-white font-semibold py-3 rounded-md text-xs flex items-center justify-center gap-2 transition-colors">
       <i data-lucide="file-up" class="w-4 h-4"></i>
-      <span>図面見積もり (24h回答)</span>
+      <span>図面見積もり（24h回答）</span>
     </a>
   </div>
 
-  <!-- GSAP & Custom JavaScript -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Custom JavaScript -->
   <script src="main.js"></script>
 </body>
 </html>

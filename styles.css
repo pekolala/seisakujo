@@ -39,6 +39,29 @@ h1, h2, h3, h4 {
   letter-spacing: -0.015em;
 }
 
+/* Japanese Mobile Typography & Natural Line Breaking */
+h1, h2, h3, h4, dt {
+  word-break: auto-phrase;
+  line-break: strict;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+p, li, dd, td {
+  line-break: strict;
+  overflow-wrap: break-word;
+}
+
+.ib {
+  display: inline-block;
+}
+
+@media (max-width: 640px) {
+  .pc-br {
+    display: none;
+  }
+}
+
 .font-mono,
 .tabular-nums,
 table td,
